@@ -1,53 +1,52 @@
 # Stock Market Snapshot
 
-**Last data fetch (IST):** 2026-11-28 01:04:53 IST
+**Last data fetch (IST):** 2026-12-01 05:01:00 IST
 
-Generated from the saved JSON files in [`stock_market/data`](stock_market/data). Market snapshots are not synchronized: bulk deals: 2026-11-27; sectors: 2026-11-28; gainers/losers: 2026-11-28 (IST). Financial-results calendar last updated: 2026-11-28T01:04:53+05:30.
+Generated from the saved JSON files in [`stock_market/data`](stock_market/data). Market snapshots are not synchronized: bulk deals: 2026-11-30; sectors: 2026-12-01; gainers/losers: 2026-12-01 (IST). Financial-results calendar last updated: 2026-12-01T05:01:00+05:30.
 
 ## Today's Bulk Deal
 
-Latest available snapshot: **2026-11-27**, with 115 reported deal rows. Showing the 10 largest rows by quantity.
+Latest available snapshot: **2026-11-30**, with 154 reported deal rows. Showing the 10 largest rows by quantity.
 
 | Symbol | Side | Quantity | Avg. price | Client |
 | --- | --- | ---: | ---: | --- |
-| [UNITECH](https://www.screener.in/company/UNITECH) | :green_circle: | 14,182,347 | 4.72 | ANKITA VISHAL SHAH |
-| [UNITECH](https://www.screener.in/company/UNITECH) | :red_circle: | 10,765,964 | 4.71 | ANKITA VISHAL SHAH |
-| [HMAAGRO](https://www.screener.in/company/HMAAGRO) | :red_circle: | 3,776,373 | 45.89 | QE SECURITIES LLP |
-| [HMAAGRO](https://www.screener.in/company/HMAAGRO) | :green_circle: | 3,751,711 | 45.49 | QE SECURITIES LLP |
-| [JAGRAN](https://www.screener.in/company/JAGRAN) | :green_circle: | 3,715,121 | 68.44 | MICROCURVES TRADING PRIVATE LIMITED |
-| [JAGRAN](https://www.screener.in/company/JAGRAN) | :red_circle: | 3,715,121 | 68.48 | MICROCURVES TRADING PRIVATE LIMITED |
-| [HMAAGRO](https://www.screener.in/company/HMAAGRO) | :green_circle: | 3,633,899 | 45.86 | HRTI PRIVATE LIMITED |
-| [IGIL](https://www.screener.in/company/IGIL) | :red_circle: | 3,358,016 | 417.00 | BCP ASIA II TOPCO PTE. LTD. |
-| [IGIL](https://www.screener.in/company/IGIL) | :red_circle: | 3,358,015 | 417.00 | BCP ASIA II TOPCO PTE . LTD . |
-| [KSHITIJPOL](https://www.screener.in/company/KSHITIJPOL) | :green_circle: | 3,269,592 | 4.22 | BHAVISHYA ECOMMERCE PRIVATE LIMITED |
+| [ITCHOTELS](https://www.screener.in/company/ITCHOTELS) | :red_circle: | 130,776,269 | 181.00 | TOBACCO MANUFACTURERS INDIA LIMITED |
+| [MEESHO](https://www.screener.in/company/MEESHO) | :red_circle: | 37,414,238 | 260.92 | INTEGRATED CORE STRATEGIES (ASIA) PTE. LTD. |
+| [MEESHO](https://www.screener.in/company/MEESHO) | :red_circle: | 30,721,401 | 262.43 | BNP PARIBAS FINANCIAL MARKETS |
+| [STEELXIND](https://www.screener.in/company/STEELXIND) | :green_circle: | 28,046,219 | 9.52 | VIZAG PROFILES PRIVATE LIMITED |
+| [STEELXIND](https://www.screener.in/company/STEELXIND) | :red_circle: | 28,046,219 | 9.52 | IDBI TRUSTEESHIP SERVICES LIMITED |
+| [ITCHOTELS](https://www.screener.in/company/ITCHOTELS) | :green_circle: | 22,099,447 | 181.00 | FRANKLIN TEMPLETON MUTUAL FUND |
+| [ITCHOTELS](https://www.screener.in/company/ITCHOTELS) | :green_circle: | 20,718,232 | 181.00 | MOTILAL OSWAL MUTUAL FUND |
+| [ABCAPITAL](https://www.screener.in/company/ABCAPITAL) | :green_circle: | 19,395,000 | 412.00 | GRASIM INDUSTRIES LIMITED |
+| [ABCAPITAL](https://www.screener.in/company/ABCAPITAL) | :red_circle: | 19,395,000 | 412.00 | CITIGROUP GLOBAL MARKETS MAURITIUS PRIVATE LIMITED |
+| [ITCHOTELS](https://www.screener.in/company/ITCHOTELS) | :green_circle: | 12,661,141 | 181.00 | SBI MUTUAL FUND |
 
 ## Today's and Upcoming Results
 
-NSE financial-result symbols from **2026-11-28** onward, grouped by event date.
+NSE financial-result symbols from **2026-12-01** onward, grouped by event date.
 
-- **2026-11-28 (4 symbols):** [BRNL](https://www.screener.in/company/BRNL) , [KHFM](https://www.screener.in/company/KHFM) , [MONOPHARMA](https://www.screener.in/company/MONOPHARMA) , [NDRINVIT](https://www.screener.in/company/NDRINVIT)
-- **2026-11-30 (5 symbols):** [ANYA](https://www.screener.in/company/ANYA) , [GSMFOILS](https://www.screener.in/company/GSMFOILS) , [OPAL](https://www.screener.in/company/OPAL) , [RBMINFRA](https://www.screener.in/company/RBMINFRA) , [VPFL](https://www.screener.in/company/VPFL)
 - **2026-12-03 (1 symbol):** [JKSHAH](https://www.screener.in/company/JKSHAH)
+- **2026-12-04 (1 symbol):** [OPAL](https://www.screener.in/company/OPAL)
 - **2026-12-05 (2 symbols):** [LATTEYS](https://www.screener.in/company/LATTEYS) , [RNBDENIMS](https://www.screener.in/company/RNBDENIMS)
 - **2026-12-08 (1 symbol):** [SABAR](https://www.screener.in/company/SABAR)
-- **2026-12-15 (1 symbol):** [ANYA](https://www.screener.in/company/ANYA)
+- **2026-12-15 (3 symbols):** [ANYA](https://www.screener.in/company/ANYA) , [MONOPHARMA](https://www.screener.in/company/MONOPHARMA) , [RBMINFRA](https://www.screener.in/company/RBMINFRA)
 
 ## Trending Sectors Today
 
-Latest available snapshot: **2026-11-28**. Top 10 sectors by reported rank; breadth is positive stocks / total stocks.
+Latest available snapshot: **2026-12-01**. Top 10 sectors by reported rank; breadth is positive stocks / total stocks.
 
 | Rank | Sector | Day change | Positive breadth |
 | ---: | --- | ---: | ---: |
-| 1 | Sugar | :green_circle: +2.72% | 29 / 35 |
-| 2 | Defence | :green_circle: +2.68% | 23 / 25 |
-| 3 | Electronic Manufacturers | :green_circle: +2.07% | 28 / 42 |
-| 4 | Textiles | :green_circle: +1.99% | 155 / 268 |
-| 5 | Engineering | :green_circle: +1.80% | 174 / 276 |
-| 6 | Metals & Mining | :green_circle: +1.57% | 124 / 191 |
-| 7 | Chemicals | :green_circle: +1.41% | 161 / 254 |
-| 8 | Professional Services | :green_circle: +1.36% | 49 / 81 |
-| 9 | Leather | :green_circle: +1.32% | 2 / 4 |
-| 10 | Jewellery | :green_circle: +1.32% | 57 / 86 |
+| 1 | Auto Ancillary | :green_circle: +3.69% | 99 / 136 |
+| 2 | Education | :green_circle: +3.26% | 15 / 36 |
+| 3 | Professional Services | :green_circle: +3.15% | 54 / 83 |
+| 4 | Telecom | :green_circle: +2.95% | 8 / 14 |
+| 5 | E-Commerce/App based Aggregator | :green_circle: +2.87% | 13 / 24 |
+| 6 | Banks | :green_circle: +2.83% | 23 / 39 |
+| 7 | Electrical Equipment | :green_circle: +2.66% | 73 / 127 |
+| 8 | Cement | :green_circle: +2.31% | 23 / 36 |
+| 9 | Tyre | :green_circle: +2.19% | 9 / 16 |
+| 10 | Pharmaceuticals | :green_circle: +2.17% | 112 / 205 |
 
 **Multi-day sector streaks:** Consecutive appearances in the daily top 10; returns are compounded.
 
@@ -56,28 +55,28 @@ Latest available snapshot: **2026-11-28**. Top 10 sectors by reported rank; brea
 - [Auto Manufacturers](https://www.screener.in/company/Auto%20Manufacturers): 2 consecutive snapshots (2026-11-19 to 2026-11-20), :green_circle: +6.02% compounded.
 - [Electrical Appliances](https://www.screener.in/company/Electrical%20Appliances): 2 consecutive snapshots (2026-11-19 to 2026-11-20), :green_circle: +5.91% compounded.
 - [Education](https://www.screener.in/company/Education): 2 consecutive snapshots (2026-11-19 to 2026-11-20), :green_circle: +5.24% compounded.
+- [Professional Services](https://www.screener.in/company/Professional%20Services): 2 consecutive snapshots (2026-11-28 to 2026-12-01), :green_circle: +4.55% compounded.
 - [FMCG](https://www.screener.in/company/FMCG): 2 consecutive snapshots (2026-11-19 to 2026-11-20), :green_circle: +4.44% compounded.
 - [Electronic Manufacturers](https://www.screener.in/company/Electronic%20Manufacturers): 2 consecutive snapshots (2026-11-19 to 2026-11-20), :green_circle: +3.38% compounded.
 - [Auto Ancillary](https://www.screener.in/company/Auto%20Ancillary): 2 consecutive snapshots (2026-11-19 to 2026-11-20), :green_circle: +3.34% compounded.
 - [Healthcare](https://www.screener.in/company/Healthcare): 2 consecutive snapshots (2026-11-21 to 2026-11-24), :green_circle: +3.23% compounded.
-- [Cement](https://www.screener.in/company/Cement): 2 consecutive snapshots (2026-11-20 to 2026-11-21), :green_circle: +3.23% compounded.
 
 ## Today's Gainers and Losers
 
-Latest available snapshot: **2026-11-28** (NIFTY 500). Top 10 in each category by daily percentage change.
+Latest available snapshot: **2026-12-01** (NIFTY 500). Top 10 in each category by daily percentage change.
 
 | Top gainers | Change | Top losers | Change |
 | --- | ---: | --- | ---: |
-| [BEML](https://www.screener.in/company/BEML) | :green_circle: +14.99% | [JWL](https://www.screener.in/company/JWL) | :red_circle: -5.80% |
-| [AEGISLOG](https://www.screener.in/company/AEGISLOG) | :green_circle: +7.16% | [HYUNDAI](https://www.screener.in/company/HYUNDAI) | :red_circle: -4.67% |
-| [SOLARINDS](https://www.screener.in/company/SOLARINDS) | :green_circle: +6.58% | [ENDURANCE](https://www.screener.in/company/ENDURANCE) | :red_circle: -4.06% |
-| [ANGELONE](https://www.screener.in/company/ANGELONE) | :green_circle: +5.03% | [SHRIRAMFIN](https://www.screener.in/company/SHRIRAMFIN) | :red_circle: -3.99% |
-| [HFCL](https://www.screener.in/company/HFCL) | :green_circle: +5.00% | [HONASA](https://www.screener.in/company/HONASA) | :red_circle: -3.88% |
-| [STLTECH](https://www.screener.in/company/STLTECH) | :green_circle: +4.99% | [PWL](https://www.screener.in/company/PWL) | :red_circle: -3.63% |
-| [TTML](https://www.screener.in/company/TTML) | :green_circle: +4.97% | [CANHLIFE](https://www.screener.in/company/CANHLIFE) | :red_circle: -3.54% |
-| [CUPID](https://www.screener.in/company/CUPID) | :green_circle: +4.96% | [SBICARD](https://www.screener.in/company/SBICARD) | :red_circle: -3.46% |
-| [VAML](https://www.screener.in/company/VAML) | :green_circle: +4.84% | [BAJAJ-AUTO](https://www.screener.in/company/BAJAJ-AUTO) | :red_circle: -3.36% |
-| [ESCORTS](https://www.screener.in/company/ESCORTS) | :green_circle: +4.77% | [HAVELLS](https://www.screener.in/company/HAVELLS) | :red_circle: -3.27% |
+| [IGIL](https://www.screener.in/company/IGIL) | :green_circle: +9.60% | [J&KBANK](https://www.screener.in/company/J%26KBANK) | :red_circle: -6.38% |
+| [BOSCHLTD](https://www.screener.in/company/BOSCHLTD) | :green_circle: +7.99% | [CEMPRO](https://www.screener.in/company/CEMPRO) | :red_circle: -6.00% |
+| [CUPID](https://www.screener.in/company/CUPID) | :green_circle: +7.82% | [NAM-INDIA](https://www.screener.in/company/NAM-INDIA) | :red_circle: -5.43% |
+| [ENRIN](https://www.screener.in/company/ENRIN) | :green_circle: +7.42% | [KARURVYSYA](https://www.screener.in/company/KARURVYSYA) | :red_circle: -5.28% |
+| [GODFRYPHLP](https://www.screener.in/company/GODFRYPHLP) | :green_circle: +7.40% | [JWL](https://www.screener.in/company/JWL) | :red_circle: -5.21% |
+| [URBANCO](https://www.screener.in/company/URBANCO) | :green_circle: +7.40% | [HEGRAPHITE](https://www.screener.in/company/HEGRAPHITE) | :red_circle: -4.99% |
+| [BAJAJHLDNG](https://www.screener.in/company/BAJAJHLDNG) | :green_circle: +7.31% | [MANAPPURAM](https://www.screener.in/company/MANAPPURAM) | :red_circle: -4.81% |
+| [SYRMA](https://www.screener.in/company/SYRMA) | :green_circle: +7.25% | [PFOCUS](https://www.screener.in/company/PFOCUS) | :red_circle: -4.80% |
+| [MOTHERSON](https://www.screener.in/company/MOTHERSON) | :green_circle: +7.08% | [TTML](https://www.screener.in/company/TTML) | :red_circle: -4.67% |
+| [ITCHOTELS](https://www.screener.in/company/ITCHOTELS) | :green_circle: +6.27% | [HDFCAMC](https://www.screener.in/company/HDFCAMC) | :red_circle: -4.20% |
 
 **Multi-day gainers:** Consecutive appearances in the saved top-100 gainer snapshots; returns are compounded.
 
@@ -97,9 +96,9 @@ Latest available snapshot: **2026-11-28** (NIFTY 500). Top 10 in each category b
 - [HFCL](https://www.screener.in/company/HFCL): 9 consecutive snapshots (2026-11-17 to 2026-11-27), :red_circle: -29.70% compounded.
 - [STLTECH](https://www.screener.in/company/STLTECH): 8 consecutive snapshots (2026-11-17 to 2026-11-26), :red_circle: -28.39% compounded.
 - [TTML](https://www.screener.in/company/TTML): 7 consecutive snapshots (2026-11-19 to 2026-11-27), :red_circle: -16.88% compounded.
+- [ADANIGREEN](https://www.screener.in/company/ADANIGREEN): 6 consecutive snapshots (2026-11-24 to 2026-12-01), :red_circle: -13.89% compounded.
 - [APLAPOLLO](https://www.screener.in/company/APLAPOLLO): 5 consecutive snapshots (2026-11-20 to 2026-11-26), :red_circle: -46.24% compounded.
 - [INOXWIND](https://www.screener.in/company/INOXWIND): 5 consecutive snapshots (2026-11-20 to 2026-11-26), :red_circle: -11.83% compounded.
-- [ADANIGREEN](https://www.screener.in/company/ADANIGREEN): 5 consecutive snapshots (2026-11-24 to 2026-11-28), :red_circle: -10.32% compounded.
 - [JWL](https://www.screener.in/company/JWL): 5 consecutive snapshots (2026-11-19 to 2026-11-25), :red_circle: -10.16% compounded.
 - [CONCORDBIO](https://www.screener.in/company/CONCORDBIO): 5 consecutive snapshots (2026-11-17 to 2026-11-21), :red_circle: -9.92% compounded.
 - [PFOCUS](https://www.screener.in/company/PFOCUS): 4 consecutive snapshots (2026-11-20 to 2026-11-25), :red_circle: -19.63% compounded.

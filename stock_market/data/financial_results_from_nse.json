@@ -4,7 +4,7 @@
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-event-calendar",
   "timezone": "Asia/Kolkata",
   "retention": "unlimited",
-  "updated_at": "2026-11-28T01:04:53+05:30",
+  "updated_at": "2026-12-01T05:01:00+05:30",
   "data": [
     {
       "event_date": "2026-11-12",
@@ -6945,6 +6945,97 @@
       "captured_at": "2026-11-27T01:14:41+05:30"
     },
     {
+      "event_date": "2026-12-04",
+      "market_segment": "sme",
+      "symbol": "OPAL",
+      "company_name": "Opal Luxury Time Products Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "Opal Luxury Time Products Limited has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Audited Financial results of the Company for the Yearly ended March 2022 .",
+      "announcement_timestamp": "30-Nov-2026 14:42:12",
+      "isin": "80944",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_6776_WebXMLFile_20261130_144210278.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_6776_20261130_144210308_WEB.html",
+      "captured_at": "2026-12-01T05:01:00+05:30"
+    },
+    {
+      "event_date": "2026-12-04",
+      "market_segment": "sme",
+      "symbol": "OPAL",
+      "company_name": "Opal Luxury Time Products Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "Opal Luxury Time Products Limited has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Audited Financial results of the Company for the Yearly ended March 2023 .",
+      "announcement_timestamp": "30-Nov-2026 14:41:39",
+      "isin": "80943",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_6776_WebXMLFile_20261130_144137476.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_6776_20261130_144137508_WEB.html",
+      "captured_at": "2026-12-01T05:01:00+05:30"
+    },
+    {
+      "event_date": "2026-12-04",
+      "market_segment": "sme",
+      "symbol": "OPAL",
+      "company_name": "Opal Luxury Time Products Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "Opal Luxury Time Products Limited has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Audited Financial results of the Company for the Yearly ended March 2024 .",
+      "announcement_timestamp": "30-Nov-2026 14:41:07",
+      "isin": "80925",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_6776_WebXMLFile_20261130_144105049.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_6776_20261130_144105086_WEB.html",
+      "captured_at": "2026-12-01T05:01:00+05:30"
+    },
+    {
+      "event_date": "2026-12-04",
+      "market_segment": "sme",
+      "symbol": "OPAL",
+      "company_name": "Opal Luxury Time Products Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "Opal Luxury Time Products Limited has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Audited Financial results of the Company for the Yearly ended March 2025 .",
+      "announcement_timestamp": "30-Nov-2026 14:40:33",
+      "isin": "80924",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_6776_WebXMLFile_20261130_144031597.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_6776_20261130_144031629_WEB.html",
+      "captured_at": "2026-12-01T05:01:00+05:30"
+    },
+    {
+      "event_date": "2026-12-04",
+      "market_segment": "sme",
+      "symbol": "OPAL",
+      "company_name": "Opal Luxury Time Products Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "Opal Luxury Time Products Limited has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Audited Financial results of the Company for the Yearly ended March 2026 .",
+      "announcement_timestamp": "30-Nov-2026 14:39:51",
+      "isin": "80923",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_6776_WebXMLFile_20261130_143949083.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_6776_20261130_143949117_WEB.html",
+      "captured_at": "2026-12-01T05:01:00+05:30"
+    },
+    {
+      "event_date": "2026-12-04",
+      "market_segment": "sme",
+      "symbol": "OPAL",
+      "company_name": "Opal Luxury Time Products Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "Opal Luxury Time Products Limited has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
+      "announcement_timestamp": "30-Nov-2026 14:38:51",
+      "isin": "80903",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_6776_WebXMLFile_20261130_143848994.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_6776_20261130_143849036_WEB.html",
+      "captured_at": "2026-12-01T05:01:00+05:30"
+    },
+    {
+      "event_date": "2026-12-04",
+      "market_segment": "sme",
+      "symbol": "OPAL",
+      "company_name": "Opal Luxury Time Products Limited",
+      "purpose": "Financial Results",
+      "details": "OPAL : 04-Dec-2026 :  The Company has informed the Exchange that a Board meeting to be held on November 30, 2026 has been re-scheduled. Further, the Company has informed the Exchange that the meeting of the Board of Directors of the Company will be held on December 04, 2026, , ,  To consider and approve the financial results for the period ended September 30, 2026",
+      "announcement_timestamp": "30-Nov-2026 14:15:43",
+      "isin": "106874121",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/OPAL_30112026141335_PostponementIntimationOLTPLBM04122026.pdf",
+      "ixbrl_url": null,
+      "captured_at": "2026-12-01T05:01:00+05:30"
+    },
+    {
       "event_date": "2026-12-05",
       "market_segment": "equity",
       "symbol": "LATTEYS",
@@ -7026,6 +7117,45 @@
       "attachment_url": "https://nsearchives.nseindia.in/corporate/ANYAPOLY_25112026132113_Anya_SE_Intimation_Postponement_and_Rescheduling_of_BM___3_.pdf",
       "ixbrl_url": null,
       "captured_at": "2026-11-26T01:32:24+05:30"
+    },
+    {
+      "event_date": "2026-12-15",
+      "market_segment": "sme",
+      "symbol": "MONOPHARMA",
+      "company_name": "Mono Pharmacare Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "Mono Pharmacare Limited has informed the Exchange about Board Meeting to be held on 15-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
+      "announcement_timestamp": "28-Nov-2026 12:01:50",
+      "isin": "80883",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_21893_WebXMLFile_20261128_120147656.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21893_20261128_120147693_WEB.html",
+      "captured_at": "2026-12-01T05:01:00+05:30"
+    },
+    {
+      "event_date": "2026-12-15",
+      "market_segment": "sme",
+      "symbol": "MONOPHARMA",
+      "company_name": "Mono Pharmacare Limited",
+      "purpose": "Financial Results",
+      "details": "MONOPHARMA : 15-Dec-2026 :  The Company has informed the Exchange that a Board meeting to be held on November 28, 2026 has been re-scheduled. Further, the Company has informed the Exchange that the meeting of the Board of Directors of the Company will be held on December 15, 2026,  To consider and approve the financial results for the period ended September 30, 2026",
+      "announcement_timestamp": "28-Nov-2026 11:59:37",
+      "isin": "106873367",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/MONO_28112026115906_Intimation.pdf",
+      "ixbrl_url": null,
+      "captured_at": "2026-12-01T05:01:00+05:30"
+    },
+    {
+      "event_date": "2026-12-15",
+      "market_segment": "sme",
+      "symbol": "RBMINFRA",
+      "company_name": "Rbm Infracon Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "RBMINFRA : 15-Dec-2026 :  The Company has informed the Exchange that a Board meeting to be held on November 30, 2026 has been re-scheduled. Further, the Company has informed the Exchange that the meeting of the Board of Directors of the Company will be held on December 15, 2026, To consider and approve the financial results for the period ended September 30, 2026 and other business matters",
+      "announcement_timestamp": "30-Nov-2026 14:36:39",
+      "isin": "106874130",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/RBMINFRACON_30112026143457_Postponment_of_Board_Meeting_sign.pdf",
+      "ixbrl_url": null,
+      "captured_at": "2026-12-01T05:01:00+05:30"
     }
   ]
 }
