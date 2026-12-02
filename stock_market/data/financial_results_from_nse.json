@@ -4,7 +4,7 @@
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-event-calendar",
   "timezone": "Asia/Kolkata",
   "retention": "unlimited",
-  "updated_at": "2026-12-01T05:01:00+05:30",
+  "updated_at": "2026-12-02T13:39:52+05:30",
   "data": [
     {
       "event_date": "2026-11-12",
@@ -7036,6 +7036,19 @@
       "captured_at": "2026-12-01T05:01:00+05:30"
     },
     {
+      "event_date": "2026-12-04",
+      "market_segment": "sme",
+      "symbol": "VICTORYEV",
+      "company_name": "Victory Electric Vehicles International Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended September 30, 2026",
+      "announcement_timestamp": "01-Dec-2026 18:59:14",
+      "isin": "106875902",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/VICTRORYELECTRIC_01122026185842_Intimation_to_STK.pdf",
+      "ixbrl_url": null,
+      "captured_at": "2026-12-02T13:39:52+05:30"
+    },
+    {
       "event_date": "2026-12-05",
       "market_segment": "equity",
       "symbol": "LATTEYS",
@@ -7149,6 +7162,19 @@
       "market_segment": "sme",
       "symbol": "RBMINFRA",
       "company_name": "Rbm Infracon Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "RBM INFRACON LIMITED has informed the Exchange about Board Meeting to be held on 15-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2027 .",
+      "announcement_timestamp": "01-Dec-2026 15:30:29",
+      "isin": "80983",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_21241_WebXMLFile_20261201_153027132.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21241_20261201_153027171_WEB.html",
+      "captured_at": "2026-12-02T13:39:52+05:30"
+    },
+    {
+      "event_date": "2026-12-15",
+      "market_segment": "sme",
+      "symbol": "RBMINFRA",
+      "company_name": "Rbm Infracon Limited",
       "purpose": "Financial Results/Other business matters",
       "details": "RBMINFRA : 15-Dec-2026 :  The Company has informed the Exchange that a Board meeting to be held on November 30, 2026 has been re-scheduled. Further, the Company has informed the Exchange that the meeting of the Board of Directors of the Company will be held on December 15, 2026, To consider and approve the financial results for the period ended September 30, 2026 and other business matters",
       "announcement_timestamp": "30-Nov-2026 14:36:39",
@@ -7156,6 +7182,24 @@
       "attachment_url": "https://nsearchives.nseindia.in/corporate/RBMINFRACON_30112026143457_Postponment_of_Board_Meeting_sign.pdf",
       "ixbrl_url": null,
       "captured_at": "2026-12-01T05:01:00+05:30"
+    },
+    {
+      "event_date": "2027-01-16",
+      "market_segment": "equity",
+      "symbol": "INDIACEM",
+      "company_name": "The India Cements Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+      "captured_at": "2026-12-02T13:39:52+05:30"
+    },
+    {
+      "event_date": "2027-01-18",
+      "market_segment": "equity",
+      "symbol": "ULTRACEMCO",
+      "company_name": "UltraTech Cement Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-02T13:39:52+05:30"
     }
   ]
 }
