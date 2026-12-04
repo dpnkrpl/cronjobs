@@ -7,7 +7,7 @@
     "dates": 15,
     "policy": "Keep the 15 most recent dates reported in the bulk-deals table."
   },
-  "updated_at": "2026-12-02T13:39:50+05:30",
+  "updated_at": "2026-12-05T00:50:06+05:30",
   "data": [
     {
       "deal_date": "2026-11-11",
@@ -16837,6 +16837,1804 @@
           "buy_sell": "SELL",
           "quantity": 13262500,
           "weighted_average_trade_price": 188.5,
+          "remarks": "-"
+        }
+      ]
+    },
+    {
+      "deal_date": "2026-12-04",
+      "captured_at": "2026-12-05T00:50:06+05:30",
+      "source_url": "https://www.nseindia.com/market-data/large-deals",
+      "count": 179,
+      "deals": [
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AEROPLANE",
+          "company_name": "Amir Chand Jag Kum (E) L",
+          "client_name": "L7 HITECH PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 238000,
+          "weighted_average_trade_price": 252.18,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AEROPLANE",
+          "company_name": "Amir Chand Jag Kum (E) L",
+          "client_name": "MANSUKH SECURITIES & FINANCE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 1561340,
+          "weighted_average_trade_price": 253.99,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AIRPRO",
+          "company_name": "Airpro Technology India L",
+          "client_name": "AVANEESH TRADING PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 199200,
+          "weighted_average_trade_price": 99.43,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AIRPRO",
+          "company_name": "Airpro Technology India L",
+          "client_name": "TENET BIO PHARMA PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 136800,
+          "weighted_average_trade_price": 99.9,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AIRPRO",
+          "company_name": "Airpro Technology India L",
+          "client_name": "JAY JAGANNATH STEEL AND POWER LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 253200,
+          "weighted_average_trade_price": 99.9,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AIRPRO",
+          "company_name": "Airpro Technology India L",
+          "client_name": "RATIRAJ TIBREWAL",
+          "buy_sell": "BUY",
+          "quantity": 300000,
+          "weighted_average_trade_price": 99.9,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AIRPRO",
+          "company_name": "Airpro Technology India L",
+          "client_name": "SHRIGAURI BUILDTECH PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 91200,
+          "weighted_average_trade_price": 99.9,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AIRPRO",
+          "company_name": "Airpro Technology India L",
+          "client_name": "ABHISHEK GARG",
+          "buy_sell": "BUY",
+          "quantity": 84000,
+          "weighted_average_trade_price": 99.9,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AIRPRO",
+          "company_name": "Airpro Technology India L",
+          "client_name": "NAVRATANMAL JEETMAL GANNA",
+          "buy_sell": "BUY",
+          "quantity": 500400,
+          "weighted_average_trade_price": 99.9,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AIRPRO",
+          "company_name": "Airpro Technology India L",
+          "client_name": "MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 99600,
+          "weighted_average_trade_price": 99.9,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AIRPRO",
+          "company_name": "Airpro Technology India L",
+          "client_name": "INDEED ADVISORY PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 320400,
+          "weighted_average_trade_price": 99.9,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "BAGDIGITAL",
+          "company_name": "B.A.G.Convergence Limited",
+          "client_name": "ACME CAPITAL MARKET LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 139200,
+          "weighted_average_trade_price": 104.15,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "BLSPOLY",
+          "company_name": "BLS Polymers Limited",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 474572,
+          "weighted_average_trade_price": 300.49,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "BLSPOLY",
+          "company_name": "BLS Polymers Limited",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "BUY",
+          "quantity": 461413,
+          "weighted_average_trade_price": 302.02,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "CARRARO",
+          "company_name": "Carraro India Limited",
+          "client_name": "JUNOMONETA FINSOL PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 342154,
+          "weighted_average_trade_price": 583.71,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "CARRARO",
+          "company_name": "Carraro India Limited",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 369860,
+          "weighted_average_trade_price": 585.58,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "CARRARO",
+          "company_name": "Carraro India Limited",
+          "client_name": "ALGOCORE TRADING LLP",
+          "buy_sell": "BUY",
+          "quantity": 320981,
+          "weighted_average_trade_price": 586.14,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "COFFEEDAY",
+          "company_name": "Coffee Day Enterprise Ltd",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 2540769,
+          "weighted_average_trade_price": 31.02,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "COFFEEDAY",
+          "company_name": "Coffee Day Enterprise Ltd",
+          "client_name": "JUNOMONETA FINSOL PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 1477618,
+          "weighted_average_trade_price": 30.99,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "CORONA",
+          "company_name": "CORONA Remedies Limited",
+          "client_name": "HDFC MUTUAL FUND",
+          "buy_sell": "BUY",
+          "quantity": 1155926,
+          "weighted_average_trade_price": 2216.5,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "DCXINDIA",
+          "company_name": "DCX Systems Limited",
+          "client_name": "AJAY & BRINDA UPADHYAYA PRIVATE TRUST",
+          "buy_sell": "BUY",
+          "quantity": 700000,
+          "weighted_average_trade_price": 152.16,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "JUNOMONETA FINSOL PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 1186205,
+          "weighted_average_trade_price": 219.99,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 1658476,
+          "weighted_average_trade_price": 221.31,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "BLITZQUANT RESEARCH LLP",
+          "buy_sell": "BUY",
+          "quantity": 856395,
+          "weighted_average_trade_price": 223.33,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "MARWADI SHARES AND FINANCE LTD.",
+          "buy_sell": "BUY",
+          "quantity": 536909,
+          "weighted_average_trade_price": 220.58,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 1619565,
+          "weighted_average_trade_price": 220.93,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "BUY",
+          "quantity": 651310,
+          "weighted_average_trade_price": 219.21,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "J4S FINANCIAL SOLUTIONS LLP",
+          "buy_sell": "BUY",
+          "quantity": 537829,
+          "weighted_average_trade_price": 219.96,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 971847,
+          "weighted_average_trade_price": 222.43,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "ALGOCORE TRADING LLP",
+          "buy_sell": "BUY",
+          "quantity": 1453786,
+          "weighted_average_trade_price": 221.19,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "IRAGE BROKING SERVICES LLP",
+          "buy_sell": "BUY",
+          "quantity": 751863,
+          "weighted_average_trade_price": 222.75,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "J4S FINANCIAL SOLUTIONS LLP",
+          "buy_sell": "BUY",
+          "quantity": 902934,
+          "weighted_average_trade_price": 219.65,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "GOYALALUM",
+          "company_name": "Goyal Aluminiums Limited",
+          "client_name": "VKR COMMERCIAL LLP",
+          "buy_sell": "BUY",
+          "quantity": 857305,
+          "weighted_average_trade_price": 8.54,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "GSMFOILS",
+          "company_name": "GSM Foils Limited",
+          "client_name": "HI GROWTH CORPORATE SERVICES PVT LTD",
+          "buy_sell": "BUY",
+          "quantity": 81000,
+          "weighted_average_trade_price": 41.18,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "INTENTECH",
+          "company_name": "Intense Technologies Ltd",
+          "client_name": "SANGEETA PIYUSH NAHATA",
+          "buy_sell": "BUY",
+          "quantity": 158686,
+          "weighted_average_trade_price": 52.17,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 614810,
+          "weighted_average_trade_price": 260.26,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 456918,
+          "weighted_average_trade_price": 259.38,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "PERSISTENCE CAPITAL FUND I",
+          "buy_sell": "BUY",
+          "quantity": 655000,
+          "weighted_average_trade_price": 248.31,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "BUY",
+          "quantity": 420832,
+          "weighted_average_trade_price": 261.56,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "JUNOMONETA FINSOL PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 563946,
+          "weighted_average_trade_price": 257.63,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "J4S FINANCIAL SOLUTIONS LLP",
+          "buy_sell": "BUY",
+          "quantity": 284169,
+          "weighted_average_trade_price": 256.65,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 304491,
+          "weighted_average_trade_price": 261.68,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "ALGOCORE TRADING LLP",
+          "buy_sell": "BUY",
+          "quantity": 569823,
+          "weighted_average_trade_price": 259.06,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "J4S FINANCIAL SOLUTIONS LLP",
+          "buy_sell": "BUY",
+          "quantity": 384476,
+          "weighted_average_trade_price": 258.08,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "KAYNES",
+          "company_name": "Kaynes Technology Ind Ltd",
+          "client_name": "GRAVITON RESEARCH CAPITAL LLP",
+          "buy_sell": "BUY",
+          "quantity": 483291,
+          "weighted_average_trade_price": 2778.82,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "KITEX",
+          "company_name": "Kitex Garments Ltd",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 1350512,
+          "weighted_average_trade_price": 183.12,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "KITEX",
+          "company_name": "Kitex Garments Ltd",
+          "client_name": "PLUTUS WEALTH MANAGEMENT LLP",
+          "buy_sell": "BUY",
+          "quantity": 1318249,
+          "weighted_average_trade_price": 184.39,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "KITEX",
+          "company_name": "Kitex Garments Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "BUY",
+          "quantity": 1934915,
+          "weighted_average_trade_price": 183.73,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "KSHINTL",
+          "company_name": "KSH International Limited",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "BUY",
+          "quantity": 348405,
+          "weighted_average_trade_price": 1138.07,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "MARKOLINES",
+          "company_name": "Markolines Pavement Tec L",
+          "client_name": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 125325,
+          "weighted_average_trade_price": 166.73,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "MCCHRLS-B",
+          "company_name": "Mac Charles (India) Ltd.",
+          "client_name": "INDIANIVESH CAPITALS LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 84000,
+          "weighted_average_trade_price": 589.19,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "MOL",
+          "company_name": "Meghmani Organics Limited",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 2635237,
+          "weighted_average_trade_price": 55.22,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "NARMADA",
+          "company_name": "Narmada Agrobase Limited",
+          "client_name": "PAWAN KUMAR MITTAL",
+          "buy_sell": "BUY",
+          "quantity": 563856,
+          "weighted_average_trade_price": 12.94,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "NARMADA",
+          "company_name": "Narmada Agrobase Limited",
+          "client_name": "HARSH ATULKUMAR SHAH",
+          "buy_sell": "BUY",
+          "quantity": 390000,
+          "weighted_average_trade_price": 12.99,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "NECCLTD",
+          "company_name": "North East Carry Corp Ltd",
+          "client_name": "IRAGE BROKING SERVICES LLP",
+          "buy_sell": "BUY",
+          "quantity": 3183,
+          "weighted_average_trade_price": 28.5,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "NECCLTD",
+          "company_name": "North East Carry Corp Ltd",
+          "client_name": "SACHIN GOVINDLAL MODI",
+          "buy_sell": "BUY",
+          "quantity": 550000,
+          "weighted_average_trade_price": 28.52,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "NECCLTD",
+          "company_name": "North East Carry Corp Ltd",
+          "client_name": "RATHOD MANOJ CHHAGANLAL HUF",
+          "buy_sell": "BUY",
+          "quantity": 983970,
+          "weighted_average_trade_price": 28.51,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "OLAELEC",
+          "company_name": "Ola Electric Mobility Ltd",
+          "client_name": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 37985018,
+          "weighted_average_trade_price": 32.39,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "OLAELEC",
+          "company_name": "Ola Electric Mobility Ltd",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 28853951,
+          "weighted_average_trade_price": 32.62,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "OLAELEC",
+          "company_name": "Ola Electric Mobility Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "BUY",
+          "quantity": 25905468,
+          "weighted_average_trade_price": 32.24,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "PARAS",
+          "company_name": "Paras Def and Spce Tech L",
+          "client_name": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 519000,
+          "weighted_average_trade_price": 1561.71,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "PARAS",
+          "company_name": "Paras Def and Spce Tech L",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 962574,
+          "weighted_average_trade_price": 1571.69,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "PARAS",
+          "company_name": "Paras Def and Spce Tech L",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 434210,
+          "weighted_average_trade_price": 1557.42,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "PARAS",
+          "company_name": "Paras Def and Spce Tech L",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "BUY",
+          "quantity": 774559,
+          "weighted_average_trade_price": 1556.88,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "PARAS",
+          "company_name": "Paras Def and Spce Tech L",
+          "client_name": "ALGOCORE TRADING LLP",
+          "buy_sell": "BUY",
+          "quantity": 431394,
+          "weighted_average_trade_price": 1566.52,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "JUNOMONETA FINSOL PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 301989,
+          "weighted_average_trade_price": 168.44,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 338143,
+          "weighted_average_trade_price": 168.08,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "IMC INDIA SECURITIES PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 392384,
+          "weighted_average_trade_price": 167.69,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 289112,
+          "weighted_average_trade_price": 168.5,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "ALGOCORE TRADING LLP",
+          "buy_sell": "BUY",
+          "quantity": 300372,
+          "weighted_average_trade_price": 168,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "BUY",
+          "quantity": 425914,
+          "weighted_average_trade_price": 167.94,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 343243,
+          "weighted_average_trade_price": 167.09,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "RATNAVEER",
+          "company_name": "Ratnaveer Precision Eng L",
+          "client_name": "ARIHANT CAPITAL MARKETS LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 781098,
+          "weighted_average_trade_price": 461.95,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SAKSOFT",
+          "company_name": "Saksoft Limited",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 800029,
+          "weighted_average_trade_price": 135.92,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SHALPAINTS",
+          "company_name": "Shalimar Paints Ltd",
+          "client_name": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 680000,
+          "weighted_average_trade_price": 119.48,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SHALPAINTS",
+          "company_name": "Shalimar Paints Ltd",
+          "client_name": "ACME CAPITAL MARKET LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 680000,
+          "weighted_average_trade_price": 119.59,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SHALPAINTS",
+          "company_name": "Shalimar Paints Ltd",
+          "client_name": "HJS SECURITIES PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 710646,
+          "weighted_average_trade_price": 119.39,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SHALPAINTS",
+          "company_name": "Shalimar Paints Ltd",
+          "client_name": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 680000,
+          "weighted_average_trade_price": 119.45,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SHALPAINTS",
+          "company_name": "Shalimar Paints Ltd",
+          "client_name": "MUKESHBHAI SHANKARLAL DANTANIYA",
+          "buy_sell": "BUY",
+          "quantity": 680000,
+          "weighted_average_trade_price": 119.41,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SHALPAINTS",
+          "company_name": "Shalimar Paints Ltd",
+          "client_name": "MATALIA STOCK BROKING PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 818600,
+          "weighted_average_trade_price": 119.42,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "STYLEBAAZA",
+          "company_name": "Baazar Style Retail Ltd",
+          "client_name": "AMRITVANI EXIM PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 535000,
+          "weighted_average_trade_price": 560,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SUNSHINE",
+          "company_name": "Sunshine Pictures Limited",
+          "client_name": "ARIHANT CAPITAL MARKETS LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 244181,
+          "weighted_average_trade_price": 548.3,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SYNCOMF",
+          "company_name": "Syncom Formu (I) Ltd",
+          "client_name": "PLUTUS WEALTH MANAGEMENT LLP",
+          "buy_sell": "BUY",
+          "quantity": 4868597,
+          "weighted_average_trade_price": 29.19,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SYNCOMF",
+          "company_name": "Syncom Formu (I) Ltd",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 6806943,
+          "weighted_average_trade_price": 29.33,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SYNCOMF",
+          "company_name": "Syncom Formu (I) Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "BUY",
+          "quantity": 7238150,
+          "weighted_average_trade_price": 28.97,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SYNCOMF",
+          "company_name": "Syncom Formu (I) Ltd",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 5966174,
+          "weighted_average_trade_price": 29.04,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "VCL",
+          "company_name": "Vaxtex Cotfab Limited",
+          "client_name": "NEO APEX SHARE BROKING SERVICES LLP",
+          "buy_sell": "BUY",
+          "quantity": 1001423,
+          "weighted_average_trade_price": 2.27,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "VCL",
+          "company_name": "Vaxtex Cotfab Limited",
+          "client_name": "SHRI MUKTA SHARES",
+          "buy_sell": "BUY",
+          "quantity": 1720088,
+          "weighted_average_trade_price": 2.3,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "VCL",
+          "company_name": "Vaxtex Cotfab Limited",
+          "client_name": "VIVEK KANDA",
+          "buy_sell": "BUY",
+          "quantity": 1150000,
+          "weighted_average_trade_price": 2.33,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "VEEGALAND",
+          "company_name": "Veegaland Developers Ltd",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "BUY",
+          "quantity": 297865,
+          "weighted_average_trade_price": 165.4,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "VEEGALAND",
+          "company_name": "Veegaland Developers Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "BUY",
+          "quantity": 493623,
+          "weighted_average_trade_price": 165.19,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "WALCHANNAG",
+          "company_name": "Walchandnagar Ind. Ltd",
+          "client_name": "KIRAN ANIL SHAH",
+          "buy_sell": "BUY",
+          "quantity": 523370,
+          "weighted_average_trade_price": 179.52,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AEROPLANE",
+          "company_name": "Amir Chand Jag Kum (E) L",
+          "client_name": "MANSUKH SECURITIES & FINANCE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 1087685,
+          "weighted_average_trade_price": 253.78,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AEROPLANE",
+          "company_name": "Amir Chand Jag Kum (E) L",
+          "client_name": "L7 HITECH PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 1114100,
+          "weighted_average_trade_price": 254.35,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "AGARWALFT",
+          "company_name": "Agarwal Float Glass I Ltd",
+          "client_name": "SMC GLOBAL SECURITIES LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 43500,
+          "weighted_average_trade_price": 23.6,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "BAGDIGITAL",
+          "company_name": "B.A.G.Convergence Limited",
+          "client_name": "ACE FUND",
+          "buy_sell": "SELL",
+          "quantity": 137600,
+          "weighted_average_trade_price": 103.68,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "BLSPOLY",
+          "company_name": "BLS Polymers Limited",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 489373,
+          "weighted_average_trade_price": 300.96,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "BLSPOLY",
+          "company_name": "BLS Polymers Limited",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "SELL",
+          "quantity": 454208,
+          "weighted_average_trade_price": 301.31,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "CARRARO",
+          "company_name": "Carraro India Limited",
+          "client_name": "ALGOCORE TRADING LLP",
+          "buy_sell": "SELL",
+          "quantity": 320981,
+          "weighted_average_trade_price": 586.24,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "CARRARO",
+          "company_name": "Carraro India Limited",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 369860,
+          "weighted_average_trade_price": 585.97,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "CARRARO",
+          "company_name": "Carraro India Limited",
+          "client_name": "JUNOMONETA FINSOL PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 342277,
+          "weighted_average_trade_price": 584.07,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "COFFEEDAY",
+          "company_name": "Coffee Day Enterprise Ltd",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 2540769,
+          "weighted_average_trade_price": 31.04,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "COFFEEDAY",
+          "company_name": "Coffee Day Enterprise Ltd",
+          "client_name": "JUNOMONETA FINSOL PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 1481519,
+          "weighted_average_trade_price": 31,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "CORONA",
+          "company_name": "CORONA Remedies Limited",
+          "client_name": "SEPIA INVESTMENTS LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 1155926,
+          "weighted_average_trade_price": 2216.5,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "DBSTOCKBRO",
+          "company_name": "DB (Int) Stock Brokers",
+          "client_name": "ANKIT BAHETY & SONS HUF",
+          "buy_sell": "SELL",
+          "quantity": 205000,
+          "weighted_average_trade_price": 33.64,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "J4S FINANCIAL SOLUTIONS LLP",
+          "buy_sell": "SELL",
+          "quantity": 537829,
+          "weighted_average_trade_price": 220.04,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "J4S FINANCIAL SOLUTIONS LLP",
+          "buy_sell": "SELL",
+          "quantity": 902934,
+          "weighted_average_trade_price": 219.69,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 1658476,
+          "weighted_average_trade_price": 221.38,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "BLITZQUANT RESEARCH LLP",
+          "buy_sell": "SELL",
+          "quantity": 856395,
+          "weighted_average_trade_price": 223.43,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "JUNOMONETA FINSOL PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 1184622,
+          "weighted_average_trade_price": 220.09,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "SELL",
+          "quantity": 662756,
+          "weighted_average_trade_price": 220.01,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "MARWADI SHARES AND FINANCE LTD.",
+          "buy_sell": "SELL",
+          "quantity": 536909,
+          "weighted_average_trade_price": 220.69,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "IRAGE BROKING SERVICES LLP",
+          "buy_sell": "SELL",
+          "quantity": 731483,
+          "weighted_average_trade_price": 222.03,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "ALGOCORE TRADING LLP",
+          "buy_sell": "SELL",
+          "quantity": 1453786,
+          "weighted_average_trade_price": 221.27,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 1610672,
+          "weighted_average_trade_price": 221.78,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "EPACKPEB",
+          "company_name": "EPack Prefab Techn Ltd",
+          "client_name": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 971847,
+          "weighted_average_trade_price": 222.52,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "GOYALALUM",
+          "company_name": "Goyal Aluminiums Limited",
+          "client_name": "VKR COMMERCIAL LLP",
+          "buy_sell": "SELL",
+          "quantity": 204044,
+          "weighted_average_trade_price": 8.26,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "GSMFOILS",
+          "company_name": "GSM Foils Limited",
+          "client_name": "HI GROWTH CORPORATE SERVICES PVT LTD",
+          "buy_sell": "SELL",
+          "quantity": 77000,
+          "weighted_average_trade_price": 40.99,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "HGSINDIALT",
+          "company_name": "HGS (India) Limited",
+          "client_name": "TIGER STRATEGIES FUND -I",
+          "buy_sell": "SELL",
+          "quantity": 82800,
+          "weighted_average_trade_price": 166.29,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "INTENTECH",
+          "company_name": "Intense Technologies Ltd",
+          "client_name": "PIYUSH B NAHTA",
+          "buy_sell": "SELL",
+          "quantity": 158686,
+          "weighted_average_trade_price": 52.17,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "ALGOCORE TRADING LLP",
+          "buy_sell": "SELL",
+          "quantity": 569823,
+          "weighted_average_trade_price": 259.16,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "UNIFI CAPITAL PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 500000,
+          "weighted_average_trade_price": 246.26,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "SELL",
+          "quantity": 421113,
+          "weighted_average_trade_price": 259.45,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "J4S FINANCIAL SOLUTIONS LLP",
+          "buy_sell": "SELL",
+          "quantity": 384476,
+          "weighted_average_trade_price": 258.11,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "JUNOMONETA FINSOL PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 556879,
+          "weighted_average_trade_price": 257.82,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 455918,
+          "weighted_average_trade_price": 259.48,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 614810,
+          "weighted_average_trade_price": 260.29,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 304491,
+          "weighted_average_trade_price": 261.81,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "IVALUE",
+          "company_name": "Ivalue Infosolutions Ltd",
+          "client_name": "J4S FINANCIAL SOLUTIONS LLP",
+          "buy_sell": "SELL",
+          "quantity": 284169,
+          "weighted_average_trade_price": 256.67,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "KAYNES",
+          "company_name": "Kaynes Technology Ind Ltd",
+          "client_name": "GRAVITON RESEARCH CAPITAL LLP",
+          "buy_sell": "SELL",
+          "quantity": 487142,
+          "weighted_average_trade_price": 2785.29,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "KITEX",
+          "company_name": "Kitex Garments Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "SELL",
+          "quantity": 1938522,
+          "weighted_average_trade_price": 183.79,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "KITEX",
+          "company_name": "Kitex Garments Ltd",
+          "client_name": "PLUTUS WEALTH MANAGEMENT LLP",
+          "buy_sell": "SELL",
+          "quantity": 1318249,
+          "weighted_average_trade_price": 184.48,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "KITEX",
+          "company_name": "Kitex Garments Ltd",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 1359167,
+          "weighted_average_trade_price": 184.43,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "KSHINTL",
+          "company_name": "KSH International Limited",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "SELL",
+          "quantity": 354520,
+          "weighted_average_trade_price": 1132.85,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "MARKOLINES",
+          "company_name": "Markolines Pavement Tec L",
+          "client_name": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 107076,
+          "weighted_average_trade_price": 166.34,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "MASTER",
+          "company_name": "Master Components Limited",
+          "client_name": "BHALERAO PRAVIN SHRIPAD",
+          "buy_sell": "SELL",
+          "quantity": 20000,
+          "weighted_average_trade_price": 465.55,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "MOL",
+          "company_name": "Meghmani Organics Limited",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 2635237,
+          "weighted_average_trade_price": 55.26,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "NARMADA",
+          "company_name": "Narmada Agrobase Limited",
+          "client_name": "PAWAN KUMAR MITTAL",
+          "buy_sell": "SELL",
+          "quantity": 685562,
+          "weighted_average_trade_price": 12.95,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "NARMADA",
+          "company_name": "Narmada Agrobase Limited",
+          "client_name": "CHANAKYA OPPORTUNITIES FUND I",
+          "buy_sell": "SELL",
+          "quantity": 454753,
+          "weighted_average_trade_price": 12.99,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "NECCLTD",
+          "company_name": "North East Carry Corp Ltd",
+          "client_name": "N E C C AUTOMOBILES PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 2600000,
+          "weighted_average_trade_price": 28.53,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "NECCLTD",
+          "company_name": "North East Carry Corp Ltd",
+          "client_name": "IRAGE BROKING SERVICES LLP",
+          "buy_sell": "SELL",
+          "quantity": 580070,
+          "weighted_average_trade_price": 28.51,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "NECCLTD",
+          "company_name": "North East Carry Corp Ltd",
+          "client_name": "RATHOD MANOJ CHHAGANLAL HUF",
+          "buy_sell": "SELL",
+          "quantity": 977855,
+          "weighted_average_trade_price": 28.52,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "OLAELEC",
+          "company_name": "Ola Electric Mobility Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "SELL",
+          "quantity": 27315667,
+          "weighted_average_trade_price": 32.23,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "OLAELEC",
+          "company_name": "Ola Electric Mobility Ltd",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 26521253,
+          "weighted_average_trade_price": 32.45,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "OLAELEC",
+          "company_name": "Ola Electric Mobility Ltd",
+          "client_name": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 37985018,
+          "weighted_average_trade_price": 32.35,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "ONIDA",
+          "company_name": "Onida Electronics Limited",
+          "client_name": "SSPL SECURITIES PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 3100000,
+          "weighted_average_trade_price": 22.19,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "OPTIMYSTIX",
+          "company_name": "Optimystix Ent India Ltd",
+          "client_name": "MINDSPRIGHT TECHNOLOGIES PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 134400,
+          "weighted_average_trade_price": 147.17,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "PARAS",
+          "company_name": "Paras Def and Spce Tech L",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "SELL",
+          "quantity": 772959,
+          "weighted_average_trade_price": 1561.05,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "PARAS",
+          "company_name": "Paras Def and Spce Tech L",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 962574,
+          "weighted_average_trade_price": 1572.46,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "PARAS",
+          "company_name": "Paras Def and Spce Tech L",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 431427,
+          "weighted_average_trade_price": 1557.18,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "PARAS",
+          "company_name": "Paras Def and Spce Tech L",
+          "client_name": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 519000,
+          "weighted_average_trade_price": 1567.07,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "PARAS",
+          "company_name": "Paras Def and Spce Tech L",
+          "client_name": "ALGOCORE TRADING LLP",
+          "buy_sell": "SELL",
+          "quantity": 431394,
+          "weighted_average_trade_price": 1567.58,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "ALGOCORE TRADING LLP",
+          "buy_sell": "SELL",
+          "quantity": 300372,
+          "weighted_average_trade_price": 168.07,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 343243,
+          "weighted_average_trade_price": 167.18,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 295936,
+          "weighted_average_trade_price": 168.52,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "JUNOMONETA FINSOL PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 300306,
+          "weighted_average_trade_price": 168.58,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 338143,
+          "weighted_average_trade_price": 168.19,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "SELL",
+          "quantity": 437414,
+          "weighted_average_trade_price": 167.86,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "QUICKHEAL",
+          "company_name": "Quick Heal Tech Ltd",
+          "client_name": "IMC INDIA SECURITIES PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 336640,
+          "weighted_average_trade_price": 168.1,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "RATNAVEER",
+          "company_name": "Ratnaveer Precision Eng L",
+          "client_name": "ARIHANT CAPITAL MARKETS LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 772040,
+          "weighted_average_trade_price": 464.34,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "RBMINFRA",
+          "company_name": "Rbm Infracon Limited",
+          "client_name": "BIJAL PRADIP DESAI",
+          "buy_sell": "SELL",
+          "quantity": 121600,
+          "weighted_average_trade_price": 146.23,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SAHLIBHFI",
+          "company_name": "Shalibhadra Finance Ltd",
+          "client_name": "PH CAPITAL LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 250000,
+          "weighted_average_trade_price": 87,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SAKSOFT",
+          "company_name": "Saksoft Limited",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 800029,
+          "weighted_average_trade_price": 136.14,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SHALPAINTS",
+          "company_name": "Shalimar Paints Ltd",
+          "client_name": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 680000,
+          "weighted_average_trade_price": 119.41,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SHALPAINTS",
+          "company_name": "Shalimar Paints Ltd",
+          "client_name": "MUKESHBHAI SHANKARLAL DANTANIYA",
+          "buy_sell": "SELL",
+          "quantity": 680000,
+          "weighted_average_trade_price": 119.41,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SHALPAINTS",
+          "company_name": "Shalimar Paints Ltd",
+          "client_name": "ACME CAPITAL MARKET LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 680000,
+          "weighted_average_trade_price": 119.41,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SHALPAINTS",
+          "company_name": "Shalimar Paints Ltd",
+          "client_name": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 680000,
+          "weighted_average_trade_price": 119.59,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SHALPAINTS",
+          "company_name": "Shalimar Paints Ltd",
+          "client_name": "HJS SECURITIES PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 710646,
+          "weighted_average_trade_price": 119.5,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SHALPAINTS",
+          "company_name": "Shalimar Paints Ltd",
+          "client_name": "MATALIA STOCK BROKING PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 818600,
+          "weighted_average_trade_price": 119.47,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SUNSHINE",
+          "company_name": "Sunshine Pictures Limited",
+          "client_name": "ARIHANT CAPITAL MARKETS LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 146327,
+          "weighted_average_trade_price": 550.62,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SYNCOMF",
+          "company_name": "Syncom Formu (I) Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "SELL",
+          "quantity": 7434541,
+          "weighted_average_trade_price": 29.07,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SYNCOMF",
+          "company_name": "Syncom Formu (I) Ltd",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 5400549,
+          "weighted_average_trade_price": 28.9,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SYNCOMF",
+          "company_name": "Syncom Formu (I) Ltd",
+          "client_name": "PLUTUS WEALTH MANAGEMENT LLP",
+          "buy_sell": "SELL",
+          "quantity": 4868597,
+          "weighted_average_trade_price": 29.21,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "SYNCOMF",
+          "company_name": "Syncom Formu (I) Ltd",
+          "client_name": "MICROCURVES TRADING PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 6806943,
+          "weighted_average_trade_price": 29.35,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "VCL",
+          "company_name": "Vaxtex Cotfab Limited",
+          "client_name": "SHRI MUKTA SHARES",
+          "buy_sell": "SELL",
+          "quantity": 1720088,
+          "weighted_average_trade_price": 2.32,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "VCL",
+          "company_name": "Vaxtex Cotfab Limited",
+          "client_name": "NEO APEX SHARE BROKING SERVICES LLP",
+          "buy_sell": "SELL",
+          "quantity": 1543864,
+          "weighted_average_trade_price": 2.29,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "VEEGALAND",
+          "company_name": "Veegaland Developers Ltd",
+          "client_name": "HRTI PRIVATE LIMITED",
+          "buy_sell": "SELL",
+          "quantity": 311339,
+          "weighted_average_trade_price": 165.58,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "VEEGALAND",
+          "company_name": "Veegaland Developers Ltd",
+          "client_name": "QE SECURITIES LLP",
+          "buy_sell": "SELL",
+          "quantity": 510102,
+          "weighted_average_trade_price": 165.7,
+          "remarks": "-"
+        },
+        {
+          "deal_date": "2026-12-04",
+          "symbol": "WALCHANNAG",
+          "company_name": "Walchandnagar Ind. Ltd",
+          "client_name": "ANIL LAXMICHAND SHAH",
+          "buy_sell": "SELL",
+          "quantity": 523370,
+          "weighted_average_trade_price": 178.7,
           "remarks": "-"
         }
       ]
