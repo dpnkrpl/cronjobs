@@ -4,7 +4,7 @@
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-event-calendar",
   "timezone": "Asia/Kolkata",
   "retention": "unlimited",
-  "updated_at": "2026-12-05T00:50:08+05:30",
+  "updated_at": "2026-12-08T05:26:43+05:30",
   "data": [
     {
       "event_date": "2026-11-12",
@@ -7128,6 +7128,15 @@
       "captured_at": "2026-12-05T00:50:08+05:30"
     },
     {
+      "event_date": "2026-12-10",
+      "market_segment": "equity",
+      "symbol": "VIKASLIFE",
+      "company_name": "Vikas Lifecare Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ended Jun 30, 2026 and other business matters",
+      "captured_at": "2026-12-08T05:26:43+05:30"
+    },
+    {
       "event_date": "2026-12-15",
       "market_segment": "sme",
       "symbol": "ANYA",
@@ -7222,6 +7231,15 @@
       "purpose": "Financial Results",
       "details": "To consider and approve the financial results for the period ended December 31, 2026",
       "captured_at": "2026-12-02T13:39:52+05:30"
+    },
+    {
+      "event_date": "2027-01-22",
+      "market_segment": "equity",
+      "symbol": "COFORGE",
+      "company_name": "Coforge Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-08T05:26:43+05:30"
     }
   ]
 }
