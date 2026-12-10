@@ -4,7 +4,7 @@
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-event-calendar",
   "timezone": "Asia/Kolkata",
   "retention": "unlimited",
-  "updated_at": "2026-12-09T03:29:56+05:30",
+  "updated_at": "2026-12-10T06:31:54+05:30",
   "data": [
     {
       "event_date": "2026-11-12",
@@ -7213,6 +7213,32 @@
       "attachment_url": "https://nsearchives.nseindia.in/corporate/RBMINFRACON_30112026143457_Postponment_of_Board_Meeting_sign.pdf",
       "ixbrl_url": null,
       "captured_at": "2026-12-01T05:01:00+05:30"
+    },
+    {
+      "event_date": "2026-12-16",
+      "market_segment": "sme",
+      "symbol": "PHANTOMFX",
+      "company_name": "Phantom Digital Effects Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "Phantom Digital Effects Limited has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to consider and approve the Yearly Audited Financial results of the Company for the period ended March 2026 and Other business.",
+      "announcement_timestamp": "09-Dec-2026 18:56:03",
+      "isin": "81143",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_21038_WebXMLFile_20261209_185600686.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21038_20261209_185600726_WEB.html",
+      "captured_at": "2026-12-10T06:31:54+05:30"
+    },
+    {
+      "event_date": "2026-12-16",
+      "market_segment": "sme",
+      "symbol": "PHANTOMFX",
+      "company_name": "Phantom Digital Effects Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended March 31, 2026",
+      "announcement_timestamp": "09-Dec-2026 18:50:28",
+      "isin": "106882895",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/PHANTOM_09122026184649_priorintimation09122026signed.pdf",
+      "ixbrl_url": null,
+      "captured_at": "2026-12-10T06:31:54+05:30"
     },
     {
       "event_date": "2026-12-22",
