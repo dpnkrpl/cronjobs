@@ -1,31 +1,30 @@
 # Stock Market Snapshot
 
-**Last data fetch (IST):** 2026-12-10 06:31:54 IST
+**Last data fetch (IST):** 2026-12-11 09:13:08 IST
 
-Generated from the saved JSON files in [`stock_market/data`](stock_market/data). Market snapshots are not synchronized: bulk deals: 2026-12-09; sectors: 2026-12-10; gainers/losers: 2026-12-10 (IST). Financial-results calendar last updated: 2026-12-10T06:31:54+05:30.
+Generated from the saved JSON files in [`stock_market/data`](stock_market/data). Market snapshots are not synchronized: bulk deals: 2026-12-10; sectors: 2026-12-11; gainers/losers: 2026-12-11 (IST). Financial-results calendar last updated: 2026-12-11T09:13:08+05:30.
 
 ## Today's Bulk Deal
 
-Latest available snapshot: **2026-12-09**, with 244 reported deal rows. Showing the 10 largest rows by quantity.
+Latest available snapshot: **2026-12-10**, with 172 reported deal rows. Showing the 10 largest rows by quantity.
 
 | Symbol | Side | Quantity | Avg. price | Client |
 | --- | --- | ---: | ---: | --- |
-| [DHARAN](https://www.screener.in/company/DHARAN) | :green_circle: | 52,000,000 | 0.10 | TARA CAPITAL PARTNERS INDIA PRIVATE LIMITED |
-| [OLAELEC](https://www.screener.in/company/OLAELEC) | :red_circle: | 27,895,114 | 33.24 | JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED |
-| [OLAELEC](https://www.screener.in/company/OLAELEC) | :green_circle: | 27,895,114 | 33.34 | JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED |
-| [SWIGGY](https://www.screener.in/company/SWIGGY) | :red_circle: | 16,612,662 | 185.89 | GRAVITON RESEARCH CAPITAL LLP |
-| [SWIGGY](https://www.screener.in/company/SWIGGY) | :green_circle: | 16,522,142 | 185.13 | GRAVITON RESEARCH CAPITAL LLP |
-| [PAYTM](https://www.screener.in/company/PAYTM) | :red_circle: | 7,650,828 | 1,709.15 | SAIF III MAURITIUS COMPANY LIMITED |
-| [MOS](https://www.screener.in/company/MOS) | :green_circle: | 4,976,000 | 7.97 | PIYUSH VINODRAI PAREKH |
-| [QUICKHEAL](https://www.screener.in/company/QUICKHEAL) | :red_circle: | 3,998,036 | 217.21 | MICROCURVES TRADING PRIVATE LIMITED |
-| [QUICKHEAL](https://www.screener.in/company/QUICKHEAL) | :green_circle: | 3,998,036 | 217.05 | MICROCURVES TRADING PRIVATE LIMITED |
-| [NCC](https://www.screener.in/company/NCC) | :red_circle: | 3,784,769 | 124.03 | QUANT MUTUAL FUND |
+| [MEESHO](https://www.screener.in/company/MEESHO) | :red_circle: | 35,000,000 | 266.51 | PEAK XV PARTNERS INVESTMENTS V |
+| [MEESHO](https://www.screener.in/company/MEESHO) | :red_circle: | 35,000,000 | 266.51 | ELEVATION CAPITAL V LIMITED |
+| [MPHASIS](https://www.screener.in/company/MPHASIS) | :red_circle: | 22,630,244 | 2,450.10 | BCP TOPCO IX PTE. LTD. |
+| [MUFIN](https://www.screener.in/company/MUFIN) | :green_circle: | 3,198,756 | 133.83 | NIVESH CONSULTANCY PRIVATE LIMITED |
+| [MUFIN](https://www.screener.in/company/MUFIN) | :red_circle: | 3,155,756 | 133.82 | NIVESH CONSULTANCY PRIVATE LIMITED |
+| [SHRADHA](https://www.screener.in/company/SHRADHA) | :green_circle: | 3,000,000 | 25.27 | RIAAN VENTURES PRIVATE LIMITED |
+| [SHRADHA](https://www.screener.in/company/SHRADHA) | :red_circle: | 3,000,000 | 25.28 | SGR HOLDINGS PRIVATE LIMITED |
+| [MUFIN](https://www.screener.in/company/MUFIN) | :green_circle: | 2,817,601 | 134.12 | ACME CAPITAL MARKET LIMITED |
+| [MUFIN](https://www.screener.in/company/MUFIN) | :red_circle: | 2,817,601 | 134.64 | ACME CAPITAL MARKET LIMITED |
+| [EPACKPEB](https://www.screener.in/company/EPACKPEB) | :green_circle: | 2,792,698 | 227.67 | MICROCURVES TRADING PRIVATE LIMITED |
 
 ## Today's and Upcoming Results
 
-NSE financial-result symbols from **2026-12-10** onward, grouped by event date.
+NSE financial-result symbols from **2026-12-11** onward, grouped by event date.
 
-- **2026-12-10 (1 symbol):** [VIKASLIFE](https://www.screener.in/company/VIKASLIFE)
 - **2026-12-15 (3 symbols):** [ANYA](https://www.screener.in/company/ANYA) , [MONOPHARMA](https://www.screener.in/company/MONOPHARMA) , [RBMINFRA](https://www.screener.in/company/RBMINFRA)
 - **2026-12-16 (1 symbol):** [PHANTOMFX](https://www.screener.in/company/PHANTOMFX)
 - **2026-12-22 (1 symbol):** [SABAR](https://www.screener.in/company/SABAR)
@@ -35,48 +34,50 @@ NSE financial-result symbols from **2026-12-10** onward, grouped by event date.
 
 ## Trending Sectors Today
 
-Latest available snapshot: **2026-12-10**. Top 10 sectors by reported rank; breadth is positive stocks / total stocks.
+Latest available snapshot: **2026-12-11**. Top 10 sectors by reported rank; breadth is positive stocks / total stocks.
 
 | Rank | Sector | Day change | Positive breadth |
 | ---: | --- | ---: | ---: |
-| 1 | Education | :green_circle: +5.02% | 16 / 35 |
-| 2 | E-Commerce/App based Aggregator | :green_circle: +3.71% | 15 / 26 |
-| 3 | Batteries | :green_circle: +2.31% | 6 / 9 |
-| 4 | Waste Management | :green_circle: +1.81% | 10 / 15 |
-| 5 | Media & Entertainment | :green_circle: +1.76% | 64 / 131 |
-| 6 | Information Technology | :green_circle: +1.50% | 158 / 251 |
-| 7 | Leather | :green_circle: +1.08% | 2 / 4 |
-| 8 | Professional Services | :green_circle: +1.01% | 45 / 75 |
-| 9 | Bearings | :green_circle: +0.90% | 6 / 11 |
-| 10 | Textiles | :green_circle: +0.73% | 132 / 273 |
+| 1 | Textiles | :green_circle: +4.69% | 152 / 267 |
+| 2 | Plastic and Polymers | :green_circle: +1.56% | 28 / 47 |
+| 3 | Batteries | :green_circle: +1.11% | 4 / 9 |
+| 4 | Defence | :green_circle: +0.73% | 8 / 25 |
+| 5 | Water Distribution | :green_circle: +0.70% | 4 / 8 |
+| 6 | Jewellery | :green_circle: +0.54% | 41 / 85 |
+| 7 | Gas Distribution | :green_circle: +0.31% | 6 / 14 |
+| 8 | Auto Manufacturers | :green_circle: +0.13% | 15 / 30 |
+| 9 | Distributors | :green_circle: +0.08% | 99 / 179 |
+| 10 | Power | :red_circle: -0.00% | 24 / 69 |
 
 **Multi-day sector streaks:** Consecutive appearances in the daily top 10; returns are compounded.
 
 - [Professional Services](https://www.screener.in/company/Professional%20Services): 3 consecutive snapshots (2026-11-28 to 2026-12-02), :green_circle: +5.42% compounded.
 - [Sugar](https://www.screener.in/company/Sugar): 2 consecutive snapshots (2026-11-27 to 2026-11-28), :green_circle: +7.40% compounded.
 - [Information Technology](https://www.screener.in/company/Information%20Technology): 2 consecutive snapshots (2026-12-05 to 2026-12-08), :green_circle: +6.06% compounded.
+- [Textiles](https://www.screener.in/company/Textiles): 2 consecutive snapshots (2026-12-10 to 2026-12-11), :green_circle: +5.46% compounded.
 - [Electronic Manufacturers](https://www.screener.in/company/Electronic%20Manufacturers): 2 consecutive snapshots (2026-12-08 to 2026-12-09), :green_circle: +4.73% compounded.
 - [Jewellery](https://www.screener.in/company/Jewellery): 2 consecutive snapshots (2026-12-08 to 2026-12-09), :green_circle: +4.46% compounded.
+- [Batteries](https://www.screener.in/company/Batteries): 2 consecutive snapshots (2026-12-10 to 2026-12-11), :green_circle: +3.44% compounded.
 - [Engineering](https://www.screener.in/company/Engineering): 2 consecutive snapshots (2026-11-27 to 2026-11-28), :green_circle: +2.97% compounded.
 - [Metals & Mining](https://www.screener.in/company/Metals%20%26%20Mining): 2 consecutive snapshots (2026-11-27 to 2026-11-28), :green_circle: +2.52% compounded.
 - [Paper](https://www.screener.in/company/Paper): 2 consecutive snapshots (2026-12-05 to 2026-12-08), :green_circle: +1.97% compounded.
 
 ## Today's Gainers and Losers
 
-Latest available snapshot: **2026-12-10** (NIFTY 500). Top 10 in each category by daily percentage change.
+Latest available snapshot: **2026-12-11** (NIFTY 500). Top 10 in each category by daily percentage change.
 
 | Top gainers | Change | Top losers | Change |
 | --- | ---: | --- | ---: |
-| [SAMMAANCAP](https://www.screener.in/company/SAMMAANCAP) | :green_circle: +8.66% | [DIXON](https://www.screener.in/company/DIXON) | :red_circle: -5.64% |
-| [OLAELEC](https://www.screener.in/company/OLAELEC) | :green_circle: +8.18% | [PTCIL](https://www.screener.in/company/PTCIL) | :red_circle: -4.39% |
-| [NAUKRI](https://www.screener.in/company/NAUKRI) | :green_circle: +6.79% | [PFOCUS](https://www.screener.in/company/PFOCUS) | :red_circle: -4.37% |
-| [PWL](https://www.screener.in/company/PWL) | :green_circle: +6.70% | [DATAPATTNS](https://www.screener.in/company/DATAPATTNS) | :red_circle: -4.20% |
-| [TATAELXSI](https://www.screener.in/company/TATAELXSI) | :green_circle: +6.44% | [ADANIENSOL](https://www.screener.in/company/ADANIENSOL) | :red_circle: -4.03% |
-| [ZENTEC](https://www.screener.in/company/ZENTEC) | :green_circle: +6.35% | [BHARATFORG](https://www.screener.in/company/BHARATFORG) | :red_circle: -4.00% |
-| [ETERNAL](https://www.screener.in/company/ETERNAL) | :green_circle: +6.05% | [PGEL](https://www.screener.in/company/PGEL) | :red_circle: -3.68% |
-| [CUPID](https://www.screener.in/company/CUPID) | :green_circle: +5.86% | [VAML](https://www.screener.in/company/VAML) | :red_circle: -3.57% |
-| [KPITTECH](https://www.screener.in/company/KPITTECH) | :green_circle: +5.80% | [RRKABEL](https://www.screener.in/company/RRKABEL) | :red_circle: -3.44% |
-| [MAHABANK](https://www.screener.in/company/MAHABANK) | :green_circle: +5.57% | [VBL](https://www.screener.in/company/VBL) | :red_circle: -3.11% |
+| [CARBORUNIV](https://www.screener.in/company/CARBORUNIV) | :green_circle: +8.38% | [STLTECH](https://www.screener.in/company/STLTECH) | :red_circle: -3.96% |
+| [AFCONS](https://www.screener.in/company/AFCONS) | :green_circle: +1.04% | [GVT&D](https://www.screener.in/company/GVT%26D) | :red_circle: -3.02% |
+| [SIGNATURE](https://www.screener.in/company/SIGNATURE) | :green_circle: +1.01% | [BBOX](https://www.screener.in/company/BBOX) | :red_circle: -2.94% |
+| [HOMEFIRST](https://www.screener.in/company/HOMEFIRST) | :green_circle: +0.86% | [POWERINDIA](https://www.screener.in/company/POWERINDIA) | :red_circle: -2.76% |
+| [ADANIGREEN](https://www.screener.in/company/ADANIGREEN) | :green_circle: +0.73% | [HFCL](https://www.screener.in/company/HFCL) | :red_circle: -2.64% |
+| [GLAND](https://www.screener.in/company/GLAND) | :green_circle: +0.65% | [MUTHOOTFIN](https://www.screener.in/company/MUTHOOTFIN) | :red_circle: -2.62% |
+| [SCHNEIDER](https://www.screener.in/company/SCHNEIDER) | :green_circle: +0.59% | [HINDZINC](https://www.screener.in/company/HINDZINC) | :red_circle: -2.44% |
+| [NLCINDIA](https://www.screener.in/company/NLCINDIA) | :green_circle: +0.55% | [KEC](https://www.screener.in/company/KEC) | :red_circle: -2.18% |
+| [AEGISLOG](https://www.screener.in/company/AEGISLOG) | :green_circle: +0.46% | [PPLPHARMA](https://www.screener.in/company/PPLPHARMA) | :red_circle: -2.17% |
+| [TATACHEM](https://www.screener.in/company/TATACHEM) | :green_circle: +0.40% | [ANANTRAJ](https://www.screener.in/company/ANANTRAJ) | :red_circle: -2.05% |
 
 **Multi-day gainers:** Consecutive appearances in the saved top-100 gainer snapshots; returns are compounded.
 
@@ -94,12 +95,12 @@ Latest available snapshot: **2026-12-10** (NIFTY 500). Top 10 in each category b
 **Multi-day losers:** Consecutive appearances in the saved top-100 loser snapshots; returns are compounded.
 
 - [AFCONS](https://www.screener.in/company/AFCONS): 5 consecutive snapshots (2026-11-28 to 2026-12-08), :red_circle: -9.93% compounded.
+- [PTCIL](https://www.screener.in/company/PTCIL): 4 consecutive snapshots (2026-12-08 to 2026-12-11), :red_circle: -15.07% compounded.
 - [PFOCUS](https://www.screener.in/company/PFOCUS): 4 consecutive snapshots (2026-12-01 to 2026-12-08), :red_circle: -11.40% compounded.
 - [FIVESTAR](https://www.screener.in/company/FIVESTAR): 4 consecutive snapshots (2026-11-27 to 2026-12-02), :red_circle: -10.16% compounded.
 - [THANGAMAYL](https://www.screener.in/company/THANGAMAYL): 4 consecutive snapshots (2026-12-01 to 2026-12-08), :red_circle: -9.75% compounded.
 - [CGCL](https://www.screener.in/company/CGCL): 4 consecutive snapshots (2026-11-27 to 2026-12-02), :red_circle: -8.57% compounded.
-- [ADANIGREEN](https://www.screener.in/company/ADANIGREEN): 4 consecutive snapshots (2026-11-26 to 2026-12-01), :red_circle: -8.35% compounded.
 - [PIRAMALFIN](https://www.screener.in/company/PIRAMALFIN): 4 consecutive snapshots (2026-11-28 to 2026-12-05), :red_circle: -7.97% compounded.
 - [NUVAMA](https://www.screener.in/company/NUVAMA): 4 consecutive snapshots (2026-12-05 to 2026-12-10), :red_circle: -6.68% compounded.
-- [PTCIL](https://www.screener.in/company/PTCIL): 3 consecutive snapshots (2026-12-08 to 2026-12-10), :red_circle: -14.12% compounded.
 - [JWL](https://www.screener.in/company/JWL): 3 consecutive snapshots (2026-11-28 to 2026-12-02), :red_circle: -13.58% compounded.
+- [STLTECH](https://www.screener.in/company/STLTECH): 3 consecutive snapshots (2026-12-05 to 2026-12-09), :red_circle: -12.05% compounded.
