@@ -4,7 +4,7 @@
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-event-calendar",
   "timezone": "Asia/Kolkata",
   "retention": "unlimited",
-  "updated_at": "2026-12-17T01:29:43+05:30",
+  "updated_at": "2026-12-17T22:17:30+05:30",
   "data": [
     {
       "event_date": "2026-11-12",
@@ -7472,6 +7472,15 @@
       "purpose": "Financial Results",
       "details": "To consider and approve the financial results for the period ended December 31, 2026",
       "captured_at": "2026-12-08T05:26:43+05:30"
+    },
+    {
+      "event_date": "2027-01-22",
+      "market_segment": "equity",
+      "symbol": "MASTEK",
+      "company_name": "Mastek Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve Consolidated and Standalone Unaudited Financial Results of the Company as per Indian Accounting Standards (IndAS) for the third quarter and nine months ending December 31, 2026",
+      "captured_at": "2026-12-17T22:17:30+05:30"
     },
     {
       "event_date": "2027-02-03",
