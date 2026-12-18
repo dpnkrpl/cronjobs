@@ -4,7 +4,7 @@
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-event-calendar",
   "timezone": "Asia/Kolkata",
   "retention": "unlimited",
-  "updated_at": "2026-12-17T22:17:30+05:30",
+  "updated_at": "2026-12-18T21:56:24+05:30",
   "data": [
     {
       "event_date": "2026-11-12",
@@ -7431,11 +7431,38 @@
     {
       "event_date": "2026-12-23",
       "market_segment": "equity",
+      "symbol": "ANSALAPI",
+      "company_name": "Ansal Properties & Infrastructure Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended September 30, 2026",
+      "captured_at": "2026-12-18T21:56:24+05:30"
+    },
+    {
+      "event_date": "2026-12-23",
+      "market_segment": "equity",
+      "symbol": "INTEGRIS",
+      "company_name": "Integris Medtech Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended September 30, 2026",
+      "captured_at": "2026-12-18T21:56:24+05:30"
+    },
+    {
+      "event_date": "2026-12-23",
+      "market_segment": "equity",
       "symbol": "SWARA",
       "company_name": "Swara Baby Products Limited",
       "purpose": "Financial Results",
       "details": "To consider and approve the financial results for the quarter and half year ended September 30, 2026",
       "captured_at": "2026-12-17T01:29:43+05:30"
+    },
+    {
+      "event_date": "2026-12-24",
+      "market_segment": "equity",
+      "symbol": "MATANGI",
+      "company_name": "Matangi Rubber Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended September 30, 2026",
+      "captured_at": "2026-12-18T21:56:24+05:30"
     },
     {
       "event_date": "2027-01-13",
@@ -7463,6 +7490,15 @@
       "purpose": "Financial Results",
       "details": "To consider and approve the financial results for the period ended December 31, 2026",
       "captured_at": "2026-12-02T13:39:52+05:30"
+    },
+    {
+      "event_date": "2027-01-21",
+      "market_segment": "equity",
+      "symbol": "UTIAMC",
+      "company_name": "UTI Asset Management Company Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+      "captured_at": "2026-12-18T21:56:24+05:30"
     },
     {
       "event_date": "2027-01-22",
