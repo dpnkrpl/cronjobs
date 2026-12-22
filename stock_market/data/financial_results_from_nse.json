@@ -4,7 +4,7 @@
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-event-calendar",
   "timezone": "Asia/Kolkata",
   "retention": "unlimited",
-  "updated_at": "2026-12-22T01:24:02+05:30",
+  "updated_at": "2026-12-22T23:08:02+05:30",
   "data": [
     {
       "event_date": "2026-11-12",
@@ -7491,6 +7491,94 @@
       "captured_at": "2026-12-18T21:56:24+05:30"
     },
     {
+      "event_date": "2026-12-25",
+      "market_segment": "equity",
+      "symbol": "BFUTILITIE",
+      "company_name": "BF Utilities Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the Unaudited Consolidated financial results for the period ended Jun 30, 2026",
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2026-12-25",
+      "market_segment": "equity",
+      "symbol": "BFUTILITIE",
+      "company_name": "BF Utilities Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the Unaudited Consolidated financial results for the period ended September 30, 2026",
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2026-12-25",
+      "market_segment": "equity",
+      "symbol": "MEHTAHITEC",
+      "company_name": "Mehta Hitech Industries Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ended September 30, 2026 and other business matters",
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2026-12-26",
+      "market_segment": "sme",
+      "symbol": "SABAR",
+      "company_name": "Sabar Flex India Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "Sabar Flex India Limited has informed the Exchange about Board Meeting to be held on 26-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
+      "announcement_timestamp": "22-Dec-2026 18:47:38",
+      "isin": "81485",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_20681_WebXMLFile_20261222_184736163.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20681_20261222_184736196_WEB.html",
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2026-12-26",
+      "market_segment": "sme",
+      "symbol": "SABAR",
+      "company_name": "Sabar Flex India Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "SABAR : 26-Dec-2026 :  The Company has informed the Exchange that a Board meeting to be held on December 22, 2026 has been re-scheduled. Further, the Company has informed the Exchange that the meeting of the Board of Directors of the Company will be held on December 26, 2026, To consider and approve the financial results for the period ended September 30, 2026 and other business matters",
+      "announcement_timestamp": "22-Dec-2026 18:29:48",
+      "isin": "106894307",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/SABAR_22122026182907_Postponment.pdf",
+      "ixbrl_url": null,
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2026-12-28",
+      "market_segment": "equity",
+      "symbol": "VIVIMEDLAB",
+      "company_name": "Vivimed Labs Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended Jun 30, 2026",
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2026-12-28",
+      "market_segment": "sme",
+      "symbol": "AJPACK",
+      "company_name": "A J Packaging Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "A J Packaging Limited has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
+      "announcement_timestamp": "22-Dec-2026 13:38:21",
+      "isin": "81464",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_28282_WebXMLFile_20261222_133819333.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28282_20261222_133819364_WEB.html",
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2026-12-28",
+      "market_segment": "sme",
+      "symbol": "AJPACK",
+      "company_name": "A J Packaging Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended September 30, 2026",
+      "announcement_timestamp": "22-Dec-2026 13:35:15",
+      "isin": "106893694",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/AJPACKAGING_22122026133258_IntimationReg33results.pdf",
+      "ixbrl_url": null,
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
       "event_date": "2026-12-30",
       "market_segment": "equity",
       "symbol": "MILEGEARS",
@@ -7498,6 +7586,15 @@
       "purpose": "Financial Results/Other business matters",
       "details": "To consider and approve the financial results for the period ended September 30, 2026 and other business matters",
       "captured_at": "2026-12-22T01:24:02+05:30"
+    },
+    {
+      "event_date": "2027-01-07",
+      "market_segment": "equity",
+      "symbol": "PRISMOYO",
+      "company_name": "Oravel Stays Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026, along with the Limited Review Report thereon.",
+      "captured_at": "2026-12-22T23:08:02+05:30"
     },
     {
       "event_date": "2027-01-12",
@@ -7518,6 +7615,24 @@
       "captured_at": "2026-12-16T10:19:01+05:30"
     },
     {
+      "event_date": "2027-01-13",
+      "market_segment": "equity",
+      "symbol": "TATATECH",
+      "company_name": "Tata Technologies Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the Unaudited Standalone and Consolidated Financial Results for the quarter and nine months ended December 31, 2026",
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2027-01-16",
+      "market_segment": "equity",
+      "symbol": "AXISBANK",
+      "company_name": "Axis Bank Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
       "event_date": "2027-01-16",
       "market_segment": "equity",
       "symbol": "HDFCBANK",
@@ -7525,6 +7640,15 @@
       "purpose": "Financial Results",
       "details": "To consider and approve the unaudited standalone and consolidated financial results for the quarter and nine months ended December 31, 2026",
       "captured_at": "2026-12-22T01:24:02+05:30"
+    },
+    {
+      "event_date": "2027-01-16",
+      "market_segment": "equity",
+      "symbol": "ICICIBANK",
+      "company_name": "ICICI Bank Limited",
+      "purpose": "Financial Results",
+      "details": "To inter alia consider and approve the unaudited financial results (standalone and consolidated) for the quarter and nine months ending December 31, 2026",
+      "captured_at": "2026-12-22T23:08:02+05:30"
     },
     {
       "event_date": "2027-01-16",
@@ -7543,6 +7667,15 @@
       "purpose": "Financial Results",
       "details": "To consider and approve the financial results for the period ended December 31, 2026",
       "captured_at": "2026-12-02T13:39:52+05:30"
+    },
+    {
+      "event_date": "2027-01-21",
+      "market_segment": "equity",
+      "symbol": "DRREDDY",
+      "company_name": "Dr. Reddy's Laboratories Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the Unaudited Standalone andConsolidated Financial Results of the Company for the quarter ending on December 31, 2026.",
+      "captured_at": "2026-12-22T23:08:02+05:30"
     },
     {
       "event_date": "2027-01-21",
@@ -7581,6 +7714,15 @@
       "captured_at": "2026-12-17T22:17:30+05:30"
     },
     {
+      "event_date": "2027-01-23",
+      "market_segment": "equity",
+      "symbol": "INDUSINDBK",
+      "company_name": "IndusInd Bank Limited",
+      "purpose": "Financial Results",
+      "details": "IndusInd Bank Limited has informed NSE that the meeting of the Board of Directors of the Company is scheduled on 23/01/2027, inter alia, to consider and approve Unaudited Consolidated and Standalone Financial Results for the quarter and nine-months ending December 31, 2026",
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
       "event_date": "2027-01-28",
       "market_segment": "equity",
       "symbol": "BIKAJI",
@@ -7590,6 +7732,24 @@
       "captured_at": "2026-12-22T01:24:02+05:30"
     },
     {
+      "event_date": "2027-01-28",
+      "market_segment": "equity",
+      "symbol": "MAHLIFE",
+      "company_name": "Mahindra Lifespace Developers Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To, inter-alia, consider and approve the the Unaudited Standalone and Consolidated Financial Results of the Company for the Third Quarter and Nine months ending 31 December 2026 and other business matters.",
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2027-02-02",
+      "market_segment": "equity",
+      "symbol": "M&M",
+      "company_name": "Mahindra & Mahindra Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
       "event_date": "2027-02-03",
       "market_segment": "equity",
       "symbol": "BOSCHLTD",
@@ -7597,6 +7757,24 @@
       "purpose": "Financial Results/Other business matters",
       "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
       "captured_at": "2026-12-17T01:29:43+05:30"
+    },
+    {
+      "event_date": "2027-02-10",
+      "market_segment": "equity",
+      "symbol": "MINDTECK",
+      "company_name": "Mindteck (India) Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+      "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2027-02-12",
+      "market_segment": "equity",
+      "symbol": "HINDALCO",
+      "company_name": "Hindalco Industries Limited",
+      "purpose": "Financial Results",
+      "details": "To inter-alia consider and approve the Unaudited Financial results of the Company for the Quarter and nine months ending December 31, 2026.",
+      "captured_at": "2026-12-22T23:08:02+05:30"
     }
   ]
 }
