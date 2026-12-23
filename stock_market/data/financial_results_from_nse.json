@@ -4,7 +4,7 @@
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-event-calendar",
   "timezone": "Asia/Kolkata",
   "retention": "unlimited",
-  "updated_at": "2026-12-22T23:08:02+05:30",
+  "updated_at": "2026-12-23T22:59:02+05:30",
   "data": [
     {
       "event_date": "2026-11-12",
@@ -7579,6 +7579,32 @@
       "captured_at": "2026-12-22T23:08:02+05:30"
     },
     {
+      "event_date": "2026-12-29",
+      "market_segment": "sme",
+      "symbol": "SFABTECH",
+      "company_name": "Shreyas Fabtech Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "Shreyas Fabtech Limited has informed the Exchange about Board Meeting to be held on 29-Dec-2026 to consider and approve the Half Yearly Unaudited Financial results of the Company for the period ended September 2026 and Other business.",
+      "announcement_timestamp": "23-Dec-2026 19:49:38",
+      "isin": "81544",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_27060_WebXMLFile_20261223_194936363.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27060_20261223_194936402_WEB.html",
+      "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
+      "event_date": "2026-12-29",
+      "market_segment": "sme",
+      "symbol": "SFABTECH",
+      "company_name": "Shreyas Fabtech Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ended September 30, 2026 and other business matters",
+      "announcement_timestamp": "23-Dec-2026 19:46:21",
+      "isin": "106895907",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/SHREYASINC_23122026194517_SFL_INTIMATION.pdf",
+      "ixbrl_url": null,
+      "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
       "event_date": "2026-12-30",
       "market_segment": "equity",
       "symbol": "MILEGEARS",
@@ -7599,11 +7625,38 @@
     {
       "event_date": "2027-01-12",
       "market_segment": "equity",
+      "symbol": "GMBREW",
+      "company_name": "GM Breweries Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
+      "event_date": "2027-01-12",
+      "market_segment": "equity",
       "symbol": "HCLTECH",
       "company_name": "HCL Technologies Limited",
       "purpose": "Financial Results/Dividend",
       "details": "To consider and approve the financial results for the period ended December 31, 2026 and dividend",
       "captured_at": "2026-12-22T01:24:02+05:30"
+    },
+    {
+      "event_date": "2027-01-12",
+      "market_segment": "equity",
+      "symbol": "TCS",
+      "company_name": "Tata Consultancy Services Limited",
+      "purpose": "Financial Results/Dividend",
+      "details": "To consider and approve the audited financial results of the Company for the period ended December 31, 2026 and consideration of declaration of interim dividend",
+      "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
+      "event_date": "2027-01-13",
+      "market_segment": "equity",
+      "symbol": "ICICIGI",
+      "company_name": "ICICI Lombard General Insurance Company Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-23T22:59:02+05:30"
     },
     {
       "event_date": "2027-01-13",
@@ -7669,6 +7722,15 @@
       "captured_at": "2026-12-02T13:39:52+05:30"
     },
     {
+      "event_date": "2027-01-19",
+      "market_segment": "equity",
+      "symbol": "LTTS",
+      "company_name": "L&T Technology Services Limited",
+      "purpose": "Financial Results",
+      "details": "Board Meeting Intimation for Consideration and Approval of Unaudited Standalone and Consolidated Financial Results for the quarter and Nine Months Ending December 31, 2026.",
+      "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
       "event_date": "2027-01-21",
       "market_segment": "equity",
       "symbol": "DRREDDY",
@@ -7723,6 +7785,15 @@
       "captured_at": "2026-12-22T23:08:02+05:30"
     },
     {
+      "event_date": "2027-01-25",
+      "market_segment": "equity",
+      "symbol": "CAMS",
+      "company_name": "Computer Age Management Services Limited",
+      "purpose": "Financial Results/Dividend",
+      "details": "To consider and approve the financial results for the quarter ended December 31, 2026 and dividend",
+      "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
       "event_date": "2027-01-28",
       "market_segment": "equity",
       "symbol": "BIKAJI",
@@ -7741,6 +7812,51 @@
       "captured_at": "2026-12-22T23:08:02+05:30"
     },
     {
+      "event_date": "2027-01-28",
+      "market_segment": "equity",
+      "symbol": "NAVINFLUOR",
+      "company_name": "Navin Fluorine International Limited",
+      "purpose": "Financial Results",
+      "details": "Pursuant to Regulation 29 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015,this is to inform you that a Meeting of the Board of Directors of the Company is scheduled to be heldon Thursday, January 28, 2027, inter-alia, to consider, approve and take on record, the UnauditedStandalone and Consolidated Financial Results of the Company for the quarter and nine months endingDecember 31, 2026.In accordance with the provisions of SEBI (Prohibition of Insider Trading) Regulations, 2015 read withthe Company s Code of Conduct to Regulate, Monitor and Report Trading by Designated Persons andtheir immediate relatives, the Trading Window in respect of dealings in the securities of the Companywill remain closed from December 31, 2026 to January 30, 2027 (both days inclusive).This intimation is also being made available on the Company s website www.nfil.in.",
+      "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
+      "event_date": "2027-01-28",
+      "market_segment": "equity",
+      "symbol": "TTKPRESTIG",
+      "company_name": "TTK Prestige Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
+      "event_date": "2027-01-29",
+      "market_segment": "equity",
+      "symbol": "BBL",
+      "company_name": "Bharat Bijlee Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
+      "event_date": "2027-01-29",
+      "market_segment": "equity",
+      "symbol": "DABUR",
+      "company_name": "Dabur India Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the Un-audited financial results for the quarter and nine months ending on December 31, 2026",
+      "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
+      "event_date": "2027-01-29",
+      "market_segment": "equity",
+      "symbol": "NESTLEIND",
+      "company_name": "Nestle India Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the unaudited financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
       "event_date": "2027-02-02",
       "market_segment": "equity",
       "symbol": "M&M",
@@ -7757,6 +7873,15 @@
       "purpose": "Financial Results/Other business matters",
       "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
       "captured_at": "2026-12-17T01:29:43+05:30"
+    },
+    {
+      "event_date": "2027-02-05",
+      "market_segment": "equity",
+      "symbol": "TVTODAY",
+      "company_name": "TV Today Network Limited",
+      "purpose": "Financial Results",
+      "details": "To Consider and Approve the Un-audited Financial Results for the Third Quarter and Nine Months ending on December 31, 2026",
+      "captured_at": "2026-12-23T22:59:02+05:30"
     },
     {
       "event_date": "2027-02-10",
