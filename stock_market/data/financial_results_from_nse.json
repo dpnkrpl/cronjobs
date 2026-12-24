@@ -4,7 +4,7 @@
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-event-calendar",
   "timezone": "Asia/Kolkata",
   "retention": "unlimited",
-  "updated_at": "2026-12-23T22:59:02+05:30",
+  "updated_at": "2026-12-24T22:53:41+05:30",
   "data": [
     {
       "event_date": "2026-11-12",
@@ -7614,6 +7614,24 @@
       "captured_at": "2026-12-22T01:24:02+05:30"
     },
     {
+      "event_date": "2026-12-30",
+      "market_segment": "equity",
+      "symbol": "UJINPHARMA",
+      "company_name": "Ujin Pharma Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended September 30, 2026",
+      "captured_at": "2026-12-24T22:53:41+05:30"
+    },
+    {
+      "event_date": "2026-12-31",
+      "market_segment": "equity",
+      "symbol": "SRGHFL",
+      "company_name": "SRG Housing Finance Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended September 30, 2026",
+      "captured_at": "2026-12-24T22:53:41+05:30"
+    },
+    {
       "event_date": "2027-01-07",
       "market_segment": "equity",
       "symbol": "PRISMOYO",
@@ -7621,6 +7639,15 @@
       "purpose": "Financial Results",
       "details": "To consider and approve the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026, along with the Limited Review Report thereon.",
       "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2027-01-11",
+      "market_segment": "equity",
+      "symbol": "CRAMC",
+      "company_name": "Canara Robeco Asset Management Company Limited",
+      "purpose": "Financial Results",
+      "details": "Canara Robeco Asset Management Company Limited has informed the Exchange about Board Meeting to be held on January 11, 2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the quarter and nine months ended December 31, 2026.",
+      "captured_at": "2026-12-24T22:53:41+05:30"
     },
     {
       "event_date": "2027-01-12",
@@ -7661,6 +7688,15 @@
     {
       "event_date": "2027-01-13",
       "market_segment": "equity",
+      "symbol": "ICICILIFE",
+      "company_name": "ICICI Life Insurance Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-24T22:53:41+05:30"
+    },
+    {
+      "event_date": "2027-01-13",
+      "market_segment": "equity",
       "symbol": "INFY",
       "company_name": "Infosys Limited",
       "purpose": "Financial Results",
@@ -7675,6 +7711,33 @@
       "purpose": "Financial Results",
       "details": "To consider and approve the Unaudited Standalone and Consolidated Financial Results for the quarter and nine months ended December 31, 2026",
       "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2027-01-14",
+      "market_segment": "equity",
+      "symbol": "ANGELONE",
+      "company_name": "Angel One Limited",
+      "purpose": "Financial Results",
+      "details": "ANGEL ONE LIMITED has informed the Exchange about Board Meeting to be held on January 14, 2027 inter-alia to consider and approve unaudited standalone and consolidated financial results (with Limited Review) for the quarter and nine months ending December 31, 2026",
+      "captured_at": "2026-12-24T22:53:41+05:30"
+    },
+    {
+      "event_date": "2027-01-14",
+      "market_segment": "equity",
+      "symbol": "CEATLTD",
+      "company_name": "CEAT Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ending December 31, 2026 and other business matters",
+      "captured_at": "2026-12-24T22:53:41+05:30"
+    },
+    {
+      "event_date": "2027-01-14",
+      "market_segment": "equity",
+      "symbol": "HDFCAMC",
+      "company_name": "HDFC Asset Management Company Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-24T22:53:41+05:30"
     },
     {
       "event_date": "2027-01-16",
@@ -7742,6 +7805,15 @@
     {
       "event_date": "2027-01-21",
       "market_segment": "equity",
+      "symbol": "MANKIND",
+      "company_name": "Mankind Pharma Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-24T22:53:41+05:30"
+    },
+    {
+      "event_date": "2027-01-21",
+      "market_segment": "equity",
       "symbol": "UTIAMC",
       "company_name": "UTI Asset Management Company Limited",
       "purpose": "Financial Results/Other business matters",
@@ -7785,6 +7857,15 @@
       "captured_at": "2026-12-22T23:08:02+05:30"
     },
     {
+      "event_date": "2027-01-23",
+      "market_segment": "equity",
+      "symbol": "KOTAKBANK",
+      "company_name": "Kotak Mahindra Bank Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-24T22:53:41+05:30"
+    },
+    {
       "event_date": "2027-01-25",
       "market_segment": "equity",
       "symbol": "CAMS",
@@ -7792,6 +7873,15 @@
       "purpose": "Financial Results/Dividend",
       "details": "To consider and approve the financial results for the quarter ended December 31, 2026 and dividend",
       "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
+      "event_date": "2027-01-27",
+      "market_segment": "equity",
+      "symbol": "SHREDIGCEM",
+      "company_name": "Shree Digvijay Cement Co.Ltd",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-24T22:53:41+05:30"
     },
     {
       "event_date": "2027-01-28",
@@ -7859,6 +7949,15 @@
     {
       "event_date": "2027-02-02",
       "market_segment": "equity",
+      "symbol": "LALPATHLAB",
+      "company_name": "Dr. Lal Path Labs Ltd.",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+      "captured_at": "2026-12-24T22:53:41+05:30"
+    },
+    {
+      "event_date": "2027-02-02",
+      "market_segment": "equity",
       "symbol": "M&M",
       "company_name": "Mahindra & Mahindra Limited",
       "purpose": "Financial Results/Other business matters",
@@ -7873,6 +7972,15 @@
       "purpose": "Financial Results/Other business matters",
       "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
       "captured_at": "2026-12-17T01:29:43+05:30"
+    },
+    {
+      "event_date": "2027-02-03",
+      "market_segment": "equity",
+      "symbol": "FRACTAL",
+      "company_name": "Fractal Analytics Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve unaudited standalone and consolidated financial results of the Company for the quarter and nine-months ending December 31, 2026.",
+      "captured_at": "2026-12-24T22:53:41+05:30"
     },
     {
       "event_date": "2027-02-05",
