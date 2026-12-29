@@ -4,7 +4,7 @@
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-event-calendar",
   "timezone": "Asia/Kolkata",
   "retention": "unlimited",
-  "updated_at": "2026-12-29T02:28:48+05:30",
+  "updated_at": "2026-12-29T23:42:25+05:30",
   "data": [
     {
       "event_date": "2026-11-12",
@@ -7702,6 +7702,59 @@
       "captured_at": "2026-12-25T22:48:27+05:30"
     },
     {
+      "event_date": "2027-01-01",
+      "market_segment": "equity",
+      "symbol": "HEGAM",
+      "company_name": "HEG Advanced Materials Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended September 30, 2026",
+      "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
+      "event_date": "2027-01-02",
+      "market_segment": "equity",
+      "symbol": "GUJVICTORY",
+      "company_name": "Gujarat Victory Forgings Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the unaudited standalone and consolidated financial results for the quarter ended September 30, 2026",
+      "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
+      "event_date": "2027-01-02",
+      "market_segment": "sme",
+      "symbol": "SFABTECH",
+      "company_name": "Shreyas Fabtech Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "Shreyas Fabtech Limited has informed the Exchange about Board Meeting to be held on 02-Jan-2027 to consider and approve the Half Yearly Unaudited Financial results of the Company for the period ended September 2026 and Other business.",
+      "announcement_timestamp": "29-Dec-2026 13:34:28",
+      "isin": "81664",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_27060_WebXMLFile_20261229_133426570.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27060_20261229_133426604_WEB.html",
+      "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
+      "event_date": "2027-01-02",
+      "market_segment": "sme",
+      "symbol": "SFABTECH",
+      "company_name": "Shreyas Fabtech Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "SFABTECH : 02-Jan-2027 :  The Company has informed the Exchange that a Board meeting to be held on December 29, 2026 has been re-scheduled. Further, the Company has informed the Exchange that the meeting of the Board of Directors of the Company will be held on January 02, 2027, To consider and approve the financial results for the period ended September 30, 2026 and other business matters",
+      "announcement_timestamp": "29-Dec-2026 14:03:53",
+      "isin": "106902035",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/SHREYASINC_29122026140221_SFL__BM_Postponment_Intimation__02012027.pdf",
+      "ixbrl_url": null,
+      "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
+      "event_date": "2027-01-07",
+      "market_segment": "equity",
+      "symbol": "ANANDRATHI",
+      "company_name": "Anand Rathi Wealth Limited",
+      "purpose": "Financial Results",
+      "details": "i. To consider and approve and take on record the Unaudited standalone and consolidated financial results of the Company for the Third quarter and Nine months ended 31st December, 2026 after these results are reviewed by the Audit Committee of the Board.ii. Any other matter with permission of the chair.",
+      "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
       "event_date": "2027-01-07",
       "market_segment": "equity",
       "symbol": "PRISMOYO",
@@ -7736,6 +7789,15 @@
       "purpose": "Financial Results",
       "details": "To consider and approve the financial results for the period ended December 31, 2026",
       "captured_at": "2026-12-29T02:28:48+05:30"
+    },
+    {
+      "event_date": "2027-01-11",
+      "market_segment": "equity",
+      "symbol": "POONAWALLA",
+      "company_name": "Poonawalla Fincorp Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-29T23:42:25+05:30"
     },
     {
       "event_date": "2027-01-12",
@@ -7873,6 +7935,15 @@
       "captured_at": "2026-12-02T13:39:52+05:30"
     },
     {
+      "event_date": "2027-01-16",
+      "market_segment": "equity",
+      "symbol": "JKCEMENT",
+      "company_name": "JK Cement Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+      "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
       "event_date": "2027-01-18",
       "market_segment": "equity",
       "symbol": "ULTRACEMCO",
@@ -7884,11 +7955,29 @@
     {
       "event_date": "2027-01-19",
       "market_segment": "equity",
+      "symbol": "ADANIENSOL",
+      "company_name": "Adani Energy Solutions Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
+      "event_date": "2027-01-19",
+      "market_segment": "equity",
       "symbol": "LTTS",
       "company_name": "L&T Technology Services Limited",
       "purpose": "Financial Results",
       "details": "Board Meeting Intimation for Consideration and Approval of Unaudited Standalone and Consolidated Financial Results for the quarter and Nine Months Ending December 31, 2026.",
       "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
+      "event_date": "2027-01-19",
+      "market_segment": "equity",
+      "symbol": "NAM-INDIA",
+      "company_name": "Nippon Life India Asset Management Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-29T23:42:25+05:30"
     },
     {
       "event_date": "2027-01-20",
@@ -7898,6 +7987,15 @@
       "purpose": "Financial Results",
       "details": "To consider and approve the financial results for the period ended December 31, 2026",
       "captured_at": "2026-12-29T02:28:48+05:30"
+    },
+    {
+      "event_date": "2027-01-20",
+      "market_segment": "equity",
+      "symbol": "IDFCFIRSTB",
+      "company_name": "IDFC First Bank Limited",
+      "purpose": "Financial Results",
+      "details": "To Consider and Approve the Unaudited Standalone and Consolidated Financial Results of the Bank for the quarter and nine months ended December 31, 2026.",
+      "captured_at": "2026-12-29T23:42:25+05:30"
     },
     {
       "event_date": "2027-01-21",
@@ -7925,6 +8023,15 @@
       "purpose": "Financial Results",
       "details": "To consider and approve the financial results for the period ended December 31, 2026",
       "captured_at": "2026-12-24T22:53:41+05:30"
+    },
+    {
+      "event_date": "2027-01-21",
+      "market_segment": "equity",
+      "symbol": "MPHASIS",
+      "company_name": "MphasiS Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the quarter ended December 31, 2026",
+      "captured_at": "2026-12-29T23:42:25+05:30"
     },
     {
       "event_date": "2027-01-21",
@@ -8019,6 +8126,15 @@
     {
       "event_date": "2027-01-27",
       "market_segment": "equity",
+      "symbol": "M&MFIN",
+      "company_name": "Mahindra & Mahindra Financial Services Limited",
+      "purpose": "Financial Results",
+      "details": "Intimation of Board Meeting of Mahindra & Mahindra Financial Services Limited scheduled to be held on 27th January 2027 to consider and approve the unaudited financial results for the quarter ended 31st December 2026",
+      "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
+      "event_date": "2027-01-27",
+      "market_segment": "equity",
       "symbol": "SHREDIGCEM",
       "company_name": "Shree Digvijay Cement Co.Ltd",
       "purpose": "Financial Results",
@@ -8042,6 +8158,15 @@
       "purpose": "Financial Results",
       "details": "To consider and approve the financial results for the period ended December 31, 2026",
       "captured_at": "2026-12-29T02:28:48+05:30"
+    },
+    {
+      "event_date": "2027-01-28",
+      "market_segment": "equity",
+      "symbol": "KFINTECH",
+      "company_name": "Kfin Technologies Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the standalone and consolidated unaudited financial results of the Company for the quarter and nine months ending December 31, 2026.",
+      "captured_at": "2026-12-29T23:42:25+05:30"
     },
     {
       "event_date": "2027-01-28",
@@ -8082,6 +8207,15 @@
     {
       "event_date": "2027-01-28",
       "market_segment": "equity",
+      "symbol": "PGHH",
+      "company_name": "Procter & Gamble Hygiene and Health Care Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
+      "event_date": "2027-01-28",
+      "market_segment": "equity",
       "symbol": "TTKPRESTIG",
       "company_name": "TTK Prestige Limited",
       "purpose": "Financial Results",
@@ -8118,6 +8252,24 @@
     {
       "event_date": "2027-01-29",
       "market_segment": "equity",
+      "symbol": "GILLETTE",
+      "company_name": "Gillette India Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
+      "event_date": "2027-01-29",
+      "market_segment": "equity",
+      "symbol": "JSWSTEEL",
+      "company_name": "JSW Steel Limited",
+      "purpose": "Financial Results",
+      "details": "To consider, inter alia, the Un-Audited Standalone & Consolidated Financial Results for the quarter and nine months ended December 31, 2026.",
+      "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
+      "event_date": "2027-01-29",
+      "market_segment": "equity",
       "symbol": "NESTLEIND",
       "company_name": "Nestle India Limited",
       "purpose": "Financial Results",
@@ -8132,6 +8284,15 @@
       "purpose": "Financial Results/Other business matters",
       "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
       "captured_at": "2026-12-29T02:28:48+05:30"
+    },
+    {
+      "event_date": "2027-02-01",
+      "market_segment": "equity",
+      "symbol": "INSECTICID",
+      "company_name": "Insecticides (India) Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "Closure of Trading Window and Intimation of Board Meeting for consideration of financial results for the quarter ended December 31, 2026",
+      "captured_at": "2026-12-29T23:42:25+05:30"
     },
     {
       "event_date": "2027-02-02",
@@ -8199,6 +8360,15 @@
     {
       "event_date": "2027-02-05",
       "market_segment": "equity",
+      "symbol": "CENTRUM",
+      "company_name": "Centrum Capital Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+      "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
+      "event_date": "2027-02-05",
+      "market_segment": "equity",
       "symbol": "TVTODAY",
       "company_name": "TV Today Network Limited",
       "purpose": "Financial Results",
@@ -8240,6 +8410,15 @@
       "purpose": "Financial Results/Other business matters",
       "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
       "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2027-02-10",
+      "market_segment": "equity",
+      "symbol": "PGHL",
+      "company_name": "Procter & Gamble Health Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-29T23:42:25+05:30"
     },
     {
       "event_date": "2027-02-12",
