@@ -4,7 +4,7 @@
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-event-calendar",
   "timezone": "Asia/Kolkata",
   "retention": "unlimited",
-  "updated_at": "2026-12-29T23:42:25+05:30",
+  "updated_at": "2026-12-31T03:56:04+05:30",
   "data": [
     {
       "event_date": "2026-11-12",
@@ -7964,6 +7964,15 @@
     {
       "event_date": "2027-01-19",
       "market_segment": "equity",
+      "symbol": "ATGL",
+      "company_name": "Adani Total Gas Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the unaudited financial results for the quarter and nine months ended December 31, 2026",
+      "captured_at": "2026-12-31T03:56:04+05:30"
+    },
+    {
+      "event_date": "2027-01-19",
+      "market_segment": "equity",
       "symbol": "LTTS",
       "company_name": "L&T Technology Services Limited",
       "purpose": "Financial Results",
@@ -7978,6 +7987,15 @@
       "purpose": "Financial Results",
       "details": "To consider and approve the financial results for the period ended December 31, 2026",
       "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
+      "event_date": "2027-01-19",
+      "market_segment": "equity",
+      "symbol": "SMLMAH",
+      "company_name": "SML Mahindra Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-31T03:56:04+05:30"
     },
     {
       "event_date": "2027-01-20",
@@ -8072,6 +8090,15 @@
     {
       "event_date": "2027-01-22",
       "market_segment": "equity",
+      "symbol": "J&KBANK",
+      "company_name": "The Jammu & Kashmir Bank Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-31T03:56:04+05:30"
+    },
+    {
+      "event_date": "2027-01-22",
+      "market_segment": "equity",
       "symbol": "MASTEK",
       "company_name": "Mastek Limited",
       "purpose": "Financial Results",
@@ -8122,6 +8149,15 @@
       "purpose": "Financial Results/Other business matters",
       "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
       "captured_at": "2026-12-29T02:28:48+05:30"
+    },
+    {
+      "event_date": "2027-01-25",
+      "market_segment": "equity",
+      "symbol": "RML",
+      "company_name": "Rane (Madras) Limited",
+      "purpose": "Financial Results",
+      "details": "Rane (Madras) Ltd. has informed that the meeting of the Board of Directors of the Company is scheduled on January 25, 2026, inter alia, to consider and approve the Un-Audited Financial Results for the quarter and nine months ending December 31, 2026. Further, in accordance with Rane's Insider code, the 'Trading window' would remain closed for Promoters, Directors, other connected persons and designated employees of the company from December 31, 2026 to January 27, 2026 (both days inclusive) for the above purpose.",
+      "captured_at": "2026-12-31T03:56:04+05:30"
     },
     {
       "event_date": "2027-01-27",
@@ -8428,6 +8464,24 @@
       "purpose": "Financial Results",
       "details": "To inter-alia consider and approve the Unaudited Financial results of the Company for the Quarter and nine months ending December 31, 2026.",
       "captured_at": "2026-12-22T23:08:02+05:30"
+    },
+    {
+      "event_date": "2027-02-12",
+      "market_segment": "equity",
+      "symbol": "RANEHOLDIN",
+      "company_name": "Rane Holdings Limited",
+      "purpose": "Financial Results",
+      "details": "RANE HOLDINGS LTD. has informed that the meeting of the Board of Directors of the Company is scheduled on February 12,2027, inter alia, to consider and approve the Un-Audited Financial Results for the quarter and nine months ending December 31, 2026. Further, in accordance with Rane's Insider code, the 'Trading window' would remain closed for Promoters, Directors, other connected persons and designated employees of the company from December 31, 2026 to February 14,2027 (both days inclusive) for the above purpose.",
+      "captured_at": "2026-12-31T03:56:04+05:30"
+    },
+    {
+      "event_date": "2027-02-26",
+      "market_segment": "equity",
+      "symbol": "RAIN",
+      "company_name": "Rain Industries Limited",
+      "purpose": "Financial Results",
+      "details": "To inter-alia consider and approve the Annual Audited Financial Results (Standalone, Consolidated and Segment) for the Quarter and Financial Year ended December 31, 2026.",
+      "captured_at": "2026-12-31T03:56:04+05:30"
     }
   ]
 }
