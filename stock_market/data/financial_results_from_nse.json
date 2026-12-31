@@ -4,7 +4,7 @@
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-event-calendar",
   "timezone": "Asia/Kolkata",
   "retention": "unlimited",
-  "updated_at": "2026-12-31T03:56:04+05:30",
+  "updated_at": "2026-12-31T23:30:05+05:30",
   "data": [
     {
       "event_date": "2026-11-12",
@@ -7746,6 +7746,15 @@
       "captured_at": "2026-12-29T23:42:25+05:30"
     },
     {
+      "event_date": "2027-01-06",
+      "market_segment": "equity",
+      "symbol": "TIPSFILMS",
+      "company_name": "Tips Films Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the unaudited financial results for the quarter ended December 31, 2026",
+      "captured_at": "2026-12-31T23:30:05+05:30"
+    },
+    {
       "event_date": "2027-01-07",
       "market_segment": "equity",
       "symbol": "ANANDRATHI",
@@ -7802,6 +7811,15 @@
     {
       "event_date": "2027-01-12",
       "market_segment": "equity",
+      "symbol": "EIMCOELECO",
+      "company_name": "Eimco Elecon (India) Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+      "captured_at": "2026-12-31T23:30:05+05:30"
+    },
+    {
+      "event_date": "2027-01-12",
+      "market_segment": "equity",
       "symbol": "GMBREW",
       "company_name": "GM Breweries Limited",
       "purpose": "Financial Results",
@@ -7825,6 +7843,15 @@
       "purpose": "Financial Results/Dividend",
       "details": "To consider and approve the audited financial results of the Company for the period ended December 31, 2026 and consideration of declaration of interim dividend",
       "captured_at": "2026-12-23T22:59:02+05:30"
+    },
+    {
+      "event_date": "2027-01-13",
+      "market_segment": "equity",
+      "symbol": "ELECON",
+      "company_name": "Elecon Engineering Company Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+      "captured_at": "2026-12-31T23:30:05+05:30"
     },
     {
       "event_date": "2027-01-13",
@@ -7899,6 +7926,24 @@
       "captured_at": "2026-12-24T22:53:41+05:30"
     },
     {
+      "event_date": "2027-01-14",
+      "market_segment": "equity",
+      "symbol": "TECHM",
+      "company_name": "Tech Mahindra Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+      "captured_at": "2026-12-31T23:30:05+05:30"
+    },
+    {
+      "event_date": "2027-01-15",
+      "market_segment": "equity",
+      "symbol": "HDFCLIFE",
+      "company_name": "HDFC Life Insurance Company Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-31T23:30:05+05:30"
+    },
+    {
       "event_date": "2027-01-16",
       "market_segment": "equity",
       "symbol": "AXISBANK",
@@ -7964,6 +8009,15 @@
     {
       "event_date": "2027-01-19",
       "market_segment": "equity",
+      "symbol": "ASIANPAINT",
+      "company_name": "Asian Paints Limited",
+      "purpose": "Financial Results",
+      "details": "This is to inform you that a meeting of the Board of Directors of the Company will be held on Tuesday, 19th January 2027, inter alia, to consider the following: 1. Approval of audited standalone financial results of the Company for the quarter and nine months period ending 31st December 2026; and 2. Approval of unaudited consolidated financial results of the Company for the quarter and nine months period ending 31st December 2026.",
+      "captured_at": "2026-12-31T23:30:05+05:30"
+    },
+    {
+      "event_date": "2027-01-19",
+      "market_segment": "equity",
       "symbol": "ATGL",
       "company_name": "Adani Total Gas Limited",
       "purpose": "Financial Results",
@@ -8014,6 +8068,15 @@
       "purpose": "Financial Results",
       "details": "To Consider and Approve the Unaudited Standalone and Consolidated Financial Results of the Bank for the quarter and nine months ended December 31, 2026.",
       "captured_at": "2026-12-29T23:42:25+05:30"
+    },
+    {
+      "event_date": "2027-01-20",
+      "market_segment": "equity",
+      "symbol": "NUVOCO",
+      "company_name": "Nuvoco Vistas Corporation Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-31T23:30:05+05:30"
     },
     {
       "event_date": "2027-01-21",
@@ -8176,6 +8239,54 @@
       "purpose": "Financial Results",
       "details": "To consider and approve the financial results for the period ended December 31, 2026",
       "captured_at": "2026-12-24T22:53:41+05:30"
+    },
+    {
+      "event_date": "2027-01-27",
+      "market_segment": "sme",
+      "symbol": "AKIKO",
+      "company_name": "Akiko Global Services Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "AKIKO GLOBAL SERVICES LIMITED has informed the Exchange about Board Meeting to be held on 27-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
+      "announcement_timestamp": "31-Dec-2026 19:07:45",
+      "isin": "81784",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_23986_WebXMLFile_20261231_190743011.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23986_20261231_190743043_WEB.html",
+      "captured_at": "2026-12-31T23:30:05+05:30"
+    },
+    {
+      "event_date": "2027-01-27",
+      "market_segment": "sme",
+      "symbol": "AKIKO",
+      "company_name": "Akiko Global Services Limited",
+      "purpose": "Board Meeting Intimation",
+      "details": "AKIKO GLOBAL SERVICES LIMITED has informed the Exchange about Board Meeting to be held on 27-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
+      "announcement_timestamp": "31-Dec-2026 19:05:50",
+      "isin": "81765",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_23986_WebXMLFile_20261231_190548687.xml",
+      "ixbrl_url": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23986_20261231_190548718_WEB.html",
+      "captured_at": "2026-12-31T23:30:05+05:30"
+    },
+    {
+      "event_date": "2027-01-27",
+      "market_segment": "sme",
+      "symbol": "AKIKO",
+      "company_name": "Akiko Global Services Limited",
+      "purpose": "Other business matters",
+      "details": "Intimation of the Board Meeting pursuant to Regulation 29 of SEBI (Listing Obligations & Disclosures Requirements) Regulations, 2015- Quarterly Financial Results",
+      "announcement_timestamp": "31-Dec-2026 14:25:44",
+      "isin": "106905500",
+      "attachment_url": "https://nsearchives.nseindia.in/corporate/AKIKOGLOBAL_31122026142416_Prior_Intimation_Akiko.pdf",
+      "ixbrl_url": null,
+      "captured_at": "2026-12-31T23:30:05+05:30"
+    },
+    {
+      "event_date": "2027-01-28",
+      "market_segment": "equity",
+      "symbol": "ANANTRAJ",
+      "company_name": "Anant Raj Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2026-12-31T23:30:05+05:30"
     },
     {
       "event_date": "2027-01-28",
