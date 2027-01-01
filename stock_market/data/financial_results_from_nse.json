@@ -4,7 +4,7 @@
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-event-calendar",
   "timezone": "Asia/Kolkata",
   "retention": "unlimited",
-  "updated_at": "2026-12-31T23:30:05+05:30",
+  "updated_at": "2027-01-01T23:53:57+05:30",
   "data": [
     {
       "event_date": "2026-11-12",
@@ -7775,11 +7775,29 @@
     {
       "event_date": "2027-01-08",
       "market_segment": "equity",
+      "symbol": "DIGJAMLMTD",
+      "company_name": "Digjam Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2027-01-01T23:53:57+05:30"
+    },
+    {
+      "event_date": "2027-01-08",
+      "market_segment": "equity",
       "symbol": "PLASTIBLEN",
       "company_name": "Plastiblends India Limited",
       "purpose": "Financial Results",
       "details": "To consider and approve the financial results for the period ended December 31, 2026",
       "captured_at": "2026-12-29T02:28:48+05:30"
+    },
+    {
+      "event_date": "2027-01-09",
+      "market_segment": "equity",
+      "symbol": "DMART",
+      "company_name": "Avenue Supermarts Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2027-01-01T23:53:57+05:30"
     },
     {
       "event_date": "2027-01-11",
@@ -7834,6 +7852,15 @@
       "purpose": "Financial Results/Dividend",
       "details": "To consider and approve the financial results for the period ended December 31, 2026 and dividend",
       "captured_at": "2026-12-22T01:24:02+05:30"
+    },
+    {
+      "event_date": "2027-01-12",
+      "market_segment": "equity",
+      "symbol": "SWARAJENG",
+      "company_name": "Swaraj Engines Limited",
+      "purpose": "Financial Results",
+      "details": "Pursuant to Regulation 29(1)(a) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform that the Meeting of the Board of Directors of Swaraj Engines Limited will be held on 12th January, 2027 (Tuesday), to inter alia, consider and approve the Unaudited Financial Results of the Company for the third quarter and nine month period ended 31st December, 2026.",
+      "captured_at": "2027-01-01T23:53:57+05:30"
     },
     {
       "event_date": "2027-01-12",
@@ -7991,6 +8018,24 @@
     {
       "event_date": "2027-01-18",
       "market_segment": "equity",
+      "symbol": "AETHER",
+      "company_name": "Aether Industries Limited",
+      "purpose": "Financial Results/Other business matters",
+      "details": "Aether Industries Limited has informed the Exchange about Board Meeting to be held on Monday, January 18, 2027  to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended on December 31,  2026 and other business matters.",
+      "captured_at": "2027-01-01T23:53:57+05:30"
+    },
+    {
+      "event_date": "2027-01-18",
+      "market_segment": "equity",
+      "symbol": "JPPOWER",
+      "company_name": "Jaiprakash Power Ventures Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2027-01-01T23:53:57+05:30"
+    },
+    {
+      "event_date": "2027-01-18",
+      "market_segment": "equity",
       "symbol": "ULTRACEMCO",
       "company_name": "UltraTech Cement Limited",
       "purpose": "Financial Results",
@@ -8117,6 +8162,15 @@
     {
       "event_date": "2027-01-21",
       "market_segment": "equity",
+      "symbol": "SURYODAY",
+      "company_name": "Suryoday Small Finance Bank Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the period ended December 31, 2026",
+      "captured_at": "2027-01-01T23:53:57+05:30"
+    },
+    {
+      "event_date": "2027-01-21",
+      "market_segment": "equity",
       "symbol": "UTIAMC",
       "company_name": "UTI Asset Management Company Limited",
       "purpose": "Financial Results/Other business matters",
@@ -8216,11 +8270,29 @@
     {
       "event_date": "2027-01-25",
       "market_segment": "equity",
+      "symbol": "MUTHOOTCAP",
+      "company_name": "Muthoot Capital Services Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the unaudited financial results for the Quarter and Nine-months ended December 31, 2026",
+      "captured_at": "2027-01-01T23:53:57+05:30"
+    },
+    {
+      "event_date": "2027-01-25",
+      "market_segment": "equity",
       "symbol": "RML",
       "company_name": "Rane (Madras) Limited",
       "purpose": "Financial Results",
       "details": "Rane (Madras) Ltd. has informed that the meeting of the Board of Directors of the Company is scheduled on January 25, 2026, inter alia, to consider and approve the Un-Audited Financial Results for the quarter and nine months ending December 31, 2026. Further, in accordance with Rane's Insider code, the 'Trading window' would remain closed for Promoters, Directors, other connected persons and designated employees of the company from December 31, 2026 to January 27, 2026 (both days inclusive) for the above purpose.",
       "captured_at": "2026-12-31T03:56:04+05:30"
+    },
+    {
+      "event_date": "2027-01-27",
+      "market_segment": "equity",
+      "symbol": "AURIONPRO",
+      "company_name": "Aurionpro Solutions Limited",
+      "purpose": "Financial Results",
+      "details": "To consider and approve the financial results for the quarter and nine months ended December 31, 2026",
+      "captured_at": "2027-01-01T23:53:57+05:30"
     },
     {
       "event_date": "2027-01-27",
